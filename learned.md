@@ -1,5 +1,7 @@
 # Things I learned
 
+- **Bird vocalization**: Birds make sounds that people hear as melodious, and ornithologists split them into complex songs and simpler calls based on what each sound does for the bird. [Where I read it](https://en.wikipedia.org/wiki/Bird_vocalization)
+- **Cephalopod**: Cephalopod is Greek for 'head-feet': squids, octopuses and their kin have arms that grew from the foot of their mollusc ancestors, and those arms sit right at the head. [Where I read it](https://en.wikipedia.org/wiki/Cephalopod)
 - **ASCII art**: Early printers often could not draw graphics, so people built pictures out of the printable keyboard characters they could print. The pictures were made from 95 characters of the 1963 ASCII Standard. [Where I read it](https://en.wikipedia.org/wiki/ASCII_art)
 - **Acoustics**: Songbirds and frogs use sound and hearing as a key part of their mating rituals and for marking their territories. Hearing is one of the most vital survival tools in the animal world. [Where I read it](https://en.wikipedia.org/wiki/Acoustics)
 - **Feedback**: When a system's output loops back around as its own input, the system ends up feeding into itself. Cause and effect then become circular, so the whole loop has to be studied at once. [Where I read it](https://en.wikipedia.org/wiki/Feedback)
