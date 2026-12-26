@@ -1,5 +1,7 @@
 # Things I learned
 
+- **Feedback**: When a system's output loops back around as its own input, the system ends up feeding into itself. Cause and effect then become circular, so the whole loop has to be studied at once. [Where I read it](https://en.wikipedia.org/wiki/Feedback)
+- **Mimic octopus**: The mimic octopus can impersonate many different sea animals, and it is one of only a few known creatures that actively copy several species to escape predators. [Where I read it](https://en.wikipedia.org/wiki/Mimic_octopus)
 - **Regression toward the mean**: When a random measurement lands far from average, the next measurement of the same thing usually lands closer to the average. Extremes tend to drift back toward the middle on their own. [Where I read it](https://en.wikipedia.org/wiki/Regression_toward_the_mean)
 - **Biodiversity**: Tropical forests cover less than one-fifth of Earth's land yet hold about 50% of the world's species, so a small share of the planet's surface contains half its living variety. [Where I read it](https://en.wikipedia.org/wiki/Biodiversity)
 - **Audio feedback**: A microphone that hears its own loudspeaker starts a runaway loop: each pass gets amplified again, until the system howls at a pitch set by the room, the equipment, and the distance between them. [Where I read it](https://en.wikipedia.org/wiki/Audio_feedback)
