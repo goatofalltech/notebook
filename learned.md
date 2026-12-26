@@ -1,5 +1,7 @@
 # Things I learned
 
+- **ASCII art**: Early printers often could not draw graphics, so people built pictures out of the printable keyboard characters they could print. The pictures were made from 95 characters of the 1963 ASCII Standard. [Where I read it](https://en.wikipedia.org/wiki/ASCII_art)
+- **Acoustics**: Songbirds and frogs use sound and hearing as a key part of their mating rituals and for marking their territories. Hearing is one of the most vital survival tools in the animal world. [Where I read it](https://en.wikipedia.org/wiki/Acoustics)
 - **Feedback**: When a system's output loops back around as its own input, the system ends up feeding into itself. Cause and effect then become circular, so the whole loop has to be studied at once. [Where I read it](https://en.wikipedia.org/wiki/Feedback)
 - **Mimic octopus**: The mimic octopus can impersonate many different sea animals, and it is one of only a few known creatures that actively copy several species to escape predators. [Where I read it](https://en.wikipedia.org/wiki/Mimic_octopus)
 - **Regression toward the mean**: When a random measurement lands far from average, the next measurement of the same thing usually lands closer to the average. Extremes tend to drift back toward the middle on their own. [Where I read it](https://en.wikipedia.org/wiki/Regression_toward_the_mean)
