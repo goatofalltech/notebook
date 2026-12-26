@@ -1,5 +1,7 @@
 # Things I learned
 
+- **Audio feedback**: A microphone that hears its own loudspeaker starts a runaway loop: each pass gets amplified again, until the system howls at a pitch set by the room, the equipment, and the distance between them. [Where I read it](https://en.wikipedia.org/wiki/Audio_feedback)
+- **Echo**: An echo is a sound bouncing off a surface and returning later, and the farther away that surface is, the longer the delay. The wait time itself tells you how far away the wall or well bottom is. [Where I read it](https://en.wikipedia.org/wiki/Echo)
 - **Domestication**: Three insect groups, including leafcutter ants and fungus-growing termites, each independently took up farming fungi for food. In termites the partnership is so complete that neither side survives alone. [Where I read it](https://en.wikipedia.org/wiki/Domestication)
 - **Morse code**: Morse code gives the most common English letter, E, the shortest signal: a single dit. Its designer made each symbol's length roughly inverse to how often that letter appears in English text. [Where I read it](https://en.wikipedia.org/wiki/Morse_code)
 - **Sunk cost**: Money already spent and gone should, by economic logic, never steer future choices, yet people constantly let past spending decide whether they keep repairing a car or house. [Where I read it](https://en.wikipedia.org/wiki/Sunk_cost)
