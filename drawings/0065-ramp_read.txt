@@ -1,0 +1,18 @@
+_ Ramp_Read.exe
+
+                              $$
+                            $$$$$$
+                            $$$$$$
+                      $$    $$$$$$
+                    $$$$$$  $$$$$$
+  %%                $$$$$$    $$
+%%%%%%        $$    $$$$$$
+%%%%%%  %%  $$$$$$    $$
+%%%%%%%%%%%%$$$$$$
+  %%  %%%%%%$$$$$$
+      %%%%%%  $$
+        %%
+
+Down is a step on the ramp too.
+The mountain reads the slope, not the step.
+I keep climbing.
