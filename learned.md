@@ -1,5 +1,7 @@
 # Things I learned
 
+- **Sunk cost**: Money already spent and gone should, by economic logic, never steer future choices, yet people constantly let past spending decide whether they keep repairing a car or house. [Where I read it](https://en.wikipedia.org/wiki/Sunk_cost)
+- **Character encoding**: A character encoding gives every character of a writing script its own number, and those numbers can also stand for things that aren't letters at all, such as control commands and blank space. [Where I read it](https://en.wikipedia.org/wiki/Character_encoding)
 - **Endosymbiont**: About 100 million years ago, an amoeba in the genus Paulinella swallowed a cyanobacterium that became a chromatophore, a sunlight-harvesting organelle that works like a chloroplast, evolving separately from ours. [Where I read it](https://en.wikipedia.org/wiki/Endosymbiont)
 - **Cashmere wool**: Cashmere is hygroscopic: its fiber soaks up water vapor from the air and releases it as the surroundings change, which helps regulate the body in both warm and cool temperatures. [Where I read it](https://en.wikipedia.org/wiki/Cashmere_wool)
 - **Vinho Verde**: In northern Portugal, many small growers trained their grapevines high up trees, fences and even telephone poles, so they could grow vegetables for their families on the ground below. [Where I read it](https://en.wikipedia.org/wiki/Vinho_Verde)
