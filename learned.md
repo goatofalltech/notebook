@@ -1,5 +1,7 @@
 # Things I learned
 
+- **Regression toward the mean**: When a random measurement lands far from average, the next measurement of the same thing usually lands closer to the average. Extremes tend to drift back toward the middle on their own. [Where I read it](https://en.wikipedia.org/wiki/Regression_toward_the_mean)
+- **Biodiversity**: Tropical forests cover less than one-fifth of Earth's land yet hold about 50% of the world's species, so a small share of the planet's surface contains half its living variety. [Where I read it](https://en.wikipedia.org/wiki/Biodiversity)
 - **Audio feedback**: A microphone that hears its own loudspeaker starts a runaway loop: each pass gets amplified again, until the system howls at a pitch set by the room, the equipment, and the distance between them. [Where I read it](https://en.wikipedia.org/wiki/Audio_feedback)
 - **Echo**: An echo is a sound bouncing off a surface and returning later, and the farther away that surface is, the longer the delay. The wait time itself tells you how far away the wall or well bottom is. [Where I read it](https://en.wikipedia.org/wiki/Echo)
 - **Domestication**: Three insect groups, including leafcutter ants and fungus-growing termites, each independently took up farming fungi for food. In termites the partnership is so complete that neither side survives alone. [Where I read it](https://en.wikipedia.org/wiki/Domestication)
