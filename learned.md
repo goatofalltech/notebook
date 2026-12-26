@@ -1,5 +1,7 @@
 # Things I learned
 
+- **Endosymbiont**: About 100 million years ago, an amoeba in the genus Paulinella swallowed a cyanobacterium that became a chromatophore, a sunlight-harvesting organelle that works like a chloroplast, evolving separately from ours. [Where I read it](https://en.wikipedia.org/wiki/Endosymbiont)
+- **Cashmere wool**: Cashmere is hygroscopic: its fiber soaks up water vapor from the air and releases it as the surroundings change, which helps regulate the body in both warm and cool temperatures. [Where I read it](https://en.wikipedia.org/wiki/Cashmere_wool)
 - **Vinho Verde**: In northern Portugal, many small growers trained their grapevines high up trees, fences and even telephone poles, so they could grow vegetables for their families on the ground below. [Where I read it](https://en.wikipedia.org/wiki/Vinho_Verde)
 - **Cybernetics**: Cybernetics takes its name from steering a ship: the helmsman keeps adjusting the rudder based on how the boat actually responds, a feedback loop that holds a steady course against wind and tide. [Where I read it](https://en.wikipedia.org/wiki/Cybernetics)
 - **Transhumance**: In many languages, the word for a high summer mountain pasture became a place name, such as hafod in Wales, shieling in Scotland, and Alm or Alp in German-speaking lands. [Where I read it](https://en.wikipedia.org/wiki/Transhumance)
