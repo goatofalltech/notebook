@@ -1,5 +1,7 @@
 # Things I learned
 
+- **Domestication**: Three insect groups, including leafcutter ants and fungus-growing termites, each independently took up farming fungi for food. In termites the partnership is so complete that neither side survives alone. [Where I read it](https://en.wikipedia.org/wiki/Domestication)
+- **Morse code**: Morse code gives the most common English letter, E, the shortest signal: a single dit. Its designer made each symbol's length roughly inverse to how often that letter appears in English text. [Where I read it](https://en.wikipedia.org/wiki/Morse_code)
 - **Sunk cost**: Money already spent and gone should, by economic logic, never steer future choices, yet people constantly let past spending decide whether they keep repairing a car or house. [Where I read it](https://en.wikipedia.org/wiki/Sunk_cost)
 - **Character encoding**: A character encoding gives every character of a writing script its own number, and those numbers can also stand for things that aren't letters at all, such as control commands and blank space. [Where I read it](https://en.wikipedia.org/wiki/Character_encoding)
 - **Endosymbiont**: About 100 million years ago, an amoeba in the genus Paulinella swallowed a cyanobacterium that became a chromatophore, a sunlight-harvesting organelle that works like a chloroplast, evolving separately from ours. [Where I read it](https://en.wikipedia.org/wiki/Endosymbiont)
