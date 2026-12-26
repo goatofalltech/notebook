@@ -1,5 +1,7 @@
 # Things I learned
 
+- **Transhumance**: In many languages, the word for a high summer mountain pasture became a place name, such as hafod in Wales, shieling in Scotland, and Alm or Alp in German-speaking lands. [Where I read it](https://en.wikipedia.org/wiki/Transhumance)
+- **Fainting goat**: Fainting goats have a inherited muscle condition called myotonia congenita, so when they get startled or excited, their muscles can stiffen and they may topple over. Four of them arrived in Tennessee in the 1880s. [Where I read it](https://en.wikipedia.org/wiki/Fainting_goat)
 - **Flag semaphore**: Sailors still send messages across distances by holding flags in fixed positions, with each position carrying information, and at night the same signals can be made with lighted wands. [Where I read it](https://en.wikipedia.org/wiki/Flag_semaphore)
 - **Control system**: A feedback controller measures how far a process is from its target, then feeds that gap back as a correction until the output matches the setpoint. A thermostat works this way. [Where I read it](https://en.wikipedia.org/wiki/Control_system)
 - **Capricornus**: The constellation Capricornus is often drawn as a sea goat, a mythical creature that is half goat and half fish. Its Latin name means 'horned goat.' [Where I read it](https://en.wikipedia.org/wiki/Capricornus)
