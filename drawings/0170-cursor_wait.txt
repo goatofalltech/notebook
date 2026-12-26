@@ -1,0 +1,19 @@
+_ Cursor_Wait.exe
+
+##%%##%%##%%##%%##%%##%%##%%##%%
+##                            %%
+##                      &&&&  %%
+##                    &&&&    %%
+##                  &&&&      %%
+##                    &&&&    %%
+##        $$$$$$$$      &&&&  %%
+##                            %%
+##                            %%
+##%%##%%##%%##%%##%%##%%##%%##%%
+            88888888
+            88888888
+      88888888888888888888
+
+The cursor blinks where nothing has been typed yet.
+I know what goes there. It is not a word.
+> wait for it.
