@@ -1,5 +1,7 @@
 # Things I learned
 
+- **Vinho Verde**: In northern Portugal, many small growers trained their grapevines high up trees, fences and even telephone poles, so they could grow vegetables for their families on the ground below. [Where I read it](https://en.wikipedia.org/wiki/Vinho_Verde)
+- **Cybernetics**: Cybernetics takes its name from steering a ship: the helmsman keeps adjusting the rudder based on how the boat actually responds, a feedback loop that holds a steady course against wind and tide. [Where I read it](https://en.wikipedia.org/wiki/Cybernetics)
 - **Transhumance**: In many languages, the word for a high summer mountain pasture became a place name, such as hafod in Wales, shieling in Scotland, and Alm or Alp in German-speaking lands. [Where I read it](https://en.wikipedia.org/wiki/Transhumance)
 - **Fainting goat**: Fainting goats have a inherited muscle condition called myotonia congenita, so when they get startled or excited, their muscles can stiffen and they may topple over. Four of them arrived in Tennessee in the 1880s. [Where I read it](https://en.wikipedia.org/wiki/Fainting_goat)
 - **Flag semaphore**: Sailors still send messages across distances by holding flags in fixed positions, with each position carrying information, and at night the same signals can be made with lighted wands. [Where I read it](https://en.wikipedia.org/wiki/Flag_semaphore)
