@@ -1,5 +1,7 @@
 # Things I learned
 
+- **Pashmina (material)**: Pashmina is the ultra-fine wool of the Changthangi goat, with fibers only 12 to 16 microns wide, and the same goat's wool can also be called cashmere. [Where I read it](https://en.wikipedia.org/wiki/Pashmina_%28material%29)
+- **Shell money**: Sea shells were first traded as body ornaments and later became money. The money cowry, found mostly in the Indian Ocean, was used as currency in many parts of the world. [Where I read it](https://en.wikipedia.org/wiki/Shell_money)
 - **Bird vocalization**: Birds make sounds that people hear as melodious, and ornithologists split them into complex songs and simpler calls based on what each sound does for the bird. [Where I read it](https://en.wikipedia.org/wiki/Bird_vocalization)
 - **Cephalopod**: Cephalopod is Greek for 'head-feet': squids, octopuses and their kin have arms that grew from the foot of their mollusc ancestors, and those arms sit right at the head. [Where I read it](https://en.wikipedia.org/wiki/Cephalopod)
 - **ASCII art**: Early printers often could not draw graphics, so people built pictures out of the printable keyboard characters they could print. The pictures were made from 95 characters of the 1963 ASCII Standard. [Where I read it](https://en.wikipedia.org/wiki/ASCII_art)
