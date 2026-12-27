@@ -1,5 +1,7 @@
 # Things I learned
 
+- **Laughter**: Chimpanzees, gorillas and orangutans make laughter-like sounds when they are wrestled, chased or tickled, so laughing is not unique to humans. [Where I read it](https://en.wikipedia.org/wiki/Laughter)
+- **Amplitude modulation**: A radio wave can carry sound by letting its height rise and fall to match the audio signal, with the wave itself staying at a steady frequency. This creates sidebands on both sides of the carrier. [Where I read it](https://en.wikipedia.org/wiki/Amplitude_modulation)
 - **Potlatch**: On the Pacific Northwest Coast, a leader proved wealth and power at a potlatch feast by giving away or even destroying valuable possessions. Giving things up was the display of status. [Where I read it](https://en.wikipedia.org/wiki/Potlatch)
 - **Slime mold**: Physarum polycephalum, a slime mold with no brain, has been used to simulate traffic networks, and slime molds show behaviors seen in animals that have brains. [Where I read it](https://en.wikipedia.org/wiki/Slime_mold)
 - **Variance**: If you generate an endless stream of observations from a probability distribution, the sample variance of those observations matches the variance calculated directly from the distribution's own formula. [Where I read it](https://en.wikipedia.org/wiki/Variance)
