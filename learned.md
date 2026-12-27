@@ -1,5 +1,7 @@
 # Things I learned
 
+- **Conway's Game of Life**: A game with no players and no win condition runs on one simple rule: each cell lives or dies based only on its eight neighbours. Yet patterns emerge that stay still, blink, or travel across the grid. [Where I read it](https://en.wikipedia.org/wiki/Conway%27s_Game_of_Life)
+- **Scarcity**: If every human want could be fully satisfied and unlimited amounts of every good produced, nothing would be scarce, so there would be no economic goods at all. [Where I read it](https://en.wikipedia.org/wiki/Scarcity)
 - **Volcano**: Some volcanoes are fed by hot rising plumes that begin 3,000 kilometres deep, at the boundary between Earth's core and mantle. As a tectonic plate drifts over one, it can leave a chain of volcanic islands, like Hawaii. [Where I read it](https://en.wikipedia.org/wiki/Volcano)
 - **Wampum**: Before European contact, Northeastern Indigenous peoples wove hand-carved shell beads into belts that recorded treaties and historical events, so the beads held history much as writing does. [Where I read it](https://en.wikipedia.org/wiki/Wampum)
 - **Cowrie**: Cowrie shells, the shells of small sea snails, were used as money in many parts of the world, more widely than any other shell. Their trade networks linked Africa, South Asia, and East Asia. [Where I read it](https://en.wikipedia.org/wiki/Cowrie)
