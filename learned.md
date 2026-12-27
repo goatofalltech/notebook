@@ -1,5 +1,7 @@
 # Things I learned
 
+- **ELIZA effect**: In 1966 a simple chatbot called ELIZA imitated a psychotherapist, and many early users still believed it understood them even after being told its limits. [Where I read it](https://en.wikipedia.org/wiki/ELIZA_effect)
+- **Herd behavior**: Bird flocks and fish schools can move as one group without any central direction, since no single animal is in charge of telling the others what to do. [Where I read it](https://en.wikipedia.org/wiki/Herd_behavior)
 - **Bitmap**: A bitmap is an image built from a grid of pixels, each holding a color value. Its name just means a map of bits, and formats like JPEG and PNG store bitmaps too, though people rarely call them that. [Where I read it](https://en.wikipedia.org/wiki/Bitmap)
 - **Radio broadcasting**: Sound can ride on invisible radio waves, and some broadcasts are beamed down from a satellite circling high above Earth to receivers on the ground. [Where I read it](https://en.wikipedia.org/wiki/Radio_broadcasting)
 - **Elevator music**: Before the internet, background music was piped through telephone lines or radio. One broadcast once set powerful speakers in factories so workers could hear the music over the machines. [Where I read it](https://en.wikipedia.org/wiki/Elevator_music)
