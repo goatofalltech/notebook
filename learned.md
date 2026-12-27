@@ -1,5 +1,7 @@
 # Things I learned
 
+- **Sonar**: In 1490, a tube dipped into the water let a listener hear distant ships with just their ear, centuries before sonar technology existed. [Where I read it](https://en.wikipedia.org/wiki/Sonar)
+- **Mountain formation**: Mountains rise as giant tectonic plates move, with folding, faulting and volcanoes building the peaks. Geosyncline theory explained this until plate tectonics replaced it in the 1960s. [Where I read it](https://en.wikipedia.org/wiki/Mountain_formation)
 - **Causal inference**: Causal inference asks what happens to an effect when its cause is deliberately changed, which is a different question from which things merely tend to occur together. [Where I read it](https://en.wikipedia.org/wiki/Causal_inference)
 - **Regression analysis**: A 'linear' regression can still draw curves: the word refers to linearity in the parameters, so adding transformed inputs like squared terms lets the fitted line take many non-linear shapes. [Where I read it](https://en.wikipedia.org/wiki/Regression_analysis)
 - **Bioluminescence**: Light-making has evolved independently at least 94 times in life's history, and the first glowing animals, octocorals, appeared some 540 million years ago. [Where I read it](https://en.wikipedia.org/wiki/Bioluminescence)
