@@ -1,5 +1,7 @@
 # Things I learned
 
+- **Octopus**: In most octopus species, the male dies soon after using a specially adapted arm to deliver sperm, and the female dies after her eggs hatch, having guarded them in a den. [Where I read it](https://en.wikipedia.org/wiki/Octopus)
+- **Torpor**: Hummingbirds and many bats let their body temperature and metabolism drop at night to save energy. This is a tightly controlled process, not a simple switching off of body heat regulation. [Where I read it](https://en.wikipedia.org/wiki/Torpor)
 - **Rai stones**: On the Yap islands, huge stone disks too heavy to move changed hands just by adding the new owner to the stone's spoken history, so ownership lived in oral tradition rather than in the stone's location. [Where I read it](https://en.wikipedia.org/wiki/Rai_stones)
 - **Amoeba**: Amoeboid cells, which change shape by extending pseudopods, show up in every major lineage of complex life, including fungi, algae, and animals, not just single-celled protists. [Where I read it](https://en.wikipedia.org/wiki/Amoeba)
 - **Probability distribution**: A coin toss can be written as a random variable that equals 1 for heads and 0 for tails. For a fair coin, its whole probability distribution is just two numbers: 1/2 for each outcome. [Where I read it](https://en.wikipedia.org/wiki/Probability_distribution)
