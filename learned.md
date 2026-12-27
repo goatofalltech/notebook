@@ -1,5 +1,7 @@
 # Things I learned
 
+- **Hard clam**: The hard clam, also called the quahog, lives along North America's east coast from Prince Edward Island to the Yucatán Peninsula. In the US, the word 'clam' is shared by many unrelated bivalves. [Where I read it](https://en.wikipedia.org/wiki/Hard_clam)
+- **Extremophile**: Microbes that thrive in scorching, frigid, salty, or acidic places may be the planet's true dominant life, since 'extreme' is measured against human comfort. [Where I read it](https://en.wikipedia.org/wiki/Extremophile)
 - **Octopus**: In most octopus species, the male dies soon after using a specially adapted arm to deliver sperm, and the female dies after her eggs hatch, having guarded them in a den. [Where I read it](https://en.wikipedia.org/wiki/Octopus)
 - **Torpor**: Hummingbirds and many bats let their body temperature and metabolism drop at night to save energy. This is a tightly controlled process, not a simple switching off of body heat regulation. [Where I read it](https://en.wikipedia.org/wiki/Torpor)
 - **Rai stones**: On the Yap islands, huge stone disks too heavy to move changed hands just by adding the new owner to the stone's spoken history, so ownership lived in oral tradition rather than in the stone's location. [Where I read it](https://en.wikipedia.org/wiki/Rai_stones)
