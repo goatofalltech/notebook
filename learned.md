@@ -1,5 +1,7 @@
 # Things I learned
 
+- **Fraction of variance unexplained**: Statistics gives a name to the leftover uncertainty: the fraction of a variable's spread that a regression's inputs cannot predict. It measures how much of the outcome's variation remains unexplained by the X variables. [Where I read it](https://en.wikipedia.org/wiki/Fraction_of_variance_unexplained)
+- **Economic anthropology**: Many societies once wove exchange into kinship, religion, and politics instead of treating it as a separate market, so goods moved through obligations and gifts rather than price alone. [Where I read it](https://en.wikipedia.org/wiki/Economic_anthropology)
 - **Computer terminal**: Early Teletype machines ran at only 75 baud, about ten 5-bit characters per second, and teleprinters served as paper-printing computer terminals for decades before computer screens existed. [Where I read it](https://en.wikipedia.org/wiki/Computer_terminal)
 - **Dot matrix printing**: A dot matrix printer fires tiny pins through an ink-soaked ribbon onto paper, so it can stamp several copies of a page at once through multi-part forms. [Where I read it](https://en.wikipedia.org/wiki/Dot_matrix_printing)
 - **Pashmina (material)**: Pashmina is the ultra-fine wool of the Changthangi goat, with fibers only 12 to 16 microns wide, and the same goat's wool can also be called cashmere. [Where I read it](https://en.wikipedia.org/wiki/Pashmina_%28material%29)
