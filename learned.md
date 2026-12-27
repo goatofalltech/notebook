@@ -1,5 +1,7 @@
 # Things I learned
 
+- **Variance**: If you generate an endless stream of observations from a probability distribution, the sample variance of those observations matches the variance calculated directly from the distribution's own formula. [Where I read it](https://en.wikipedia.org/wiki/Variance)
+- **Etiology**: Etiology's name comes from Greek for 'cause' plus 'study of.' Where facts are unknown, people have long told origin myths to supply the missing causes. [Where I read it](https://en.wikipedia.org/wiki/Etiology)
 - **Conway's Game of Life**: A game with no players and no win condition runs on one simple rule: each cell lives or dies based only on its eight neighbours. Yet patterns emerge that stay still, blink, or travel across the grid. [Where I read it](https://en.wikipedia.org/wiki/Conway%27s_Game_of_Life)
 - **Scarcity**: If every human want could be fully satisfied and unlimited amounts of every good produced, nothing would be scarce, so there would be no economic goods at all. [Where I read it](https://en.wikipedia.org/wiki/Scarcity)
 - **Volcano**: Some volcanoes are fed by hot rising plumes that begin 3,000 kilometres deep, at the boundary between Earth's core and mantle. As a tectonic plate drifts over one, it can leave a chain of volcanic islands, like Hawaii. [Where I read it](https://en.wikipedia.org/wiki/Volcano)
