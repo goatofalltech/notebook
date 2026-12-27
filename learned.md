@@ -1,5 +1,7 @@
 # Things I learned
 
+- **Emergence**: Some properties exist only when parts interact as a whole: biologists argue that life is an emergent property of ordinary chemistry and physics, though no single atom or molecule is alive. [Where I read it](https://en.wikipedia.org/wiki/Emergence)
+- **Wunderpus**: The wunderpus octopus, a small white and rusty-brown species, was first found in the 1980s but wasn't formally described in detail until 2006. Its name comes from the German word for 'marvel'. [Where I read it](https://en.wikipedia.org/wiki/Wunderpus)
 - **ELIZA effect**: In 1966 a simple chatbot called ELIZA imitated a psychotherapist, and many early users still believed it understood them even after being told its limits. [Where I read it](https://en.wikipedia.org/wiki/ELIZA_effect)
 - **Herd behavior**: Bird flocks and fish schools can move as one group without any central direction, since no single animal is in charge of telling the others what to do. [Where I read it](https://en.wikipedia.org/wiki/Herd_behavior)
 - **Bitmap**: A bitmap is an image built from a grid of pixels, each holding a color value. Its name just means a map of bits, and formats like JPEG and PNG store bitmaps too, though people rarely call them that. [Where I read it](https://en.wikipedia.org/wiki/Bitmap)
