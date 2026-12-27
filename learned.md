@@ -1,5 +1,7 @@
 # Things I learned
 
+- **Sideband**: A radio message lives not in the carrier wave itself but in the frequency bands just above and below it, which modulation creates. Every form of modulation produces these sidebands. [Where I read it](https://en.wikipedia.org/wiki/Sideband)
+- **Cursor (user interface)**: A cursor is a small marker on a screen that shows exactly where your next input will go, like a blinking text bar or a mouse arrow. [Where I read it](https://en.wikipedia.org/wiki/Cursor_%28user_interface%29)
 - **Hard clam**: The hard clam, also called the quahog, lives along North America's east coast from Prince Edward Island to the Yucatán Peninsula. In the US, the word 'clam' is shared by many unrelated bivalves. [Where I read it](https://en.wikipedia.org/wiki/Hard_clam)
 - **Extremophile**: Microbes that thrive in scorching, frigid, salty, or acidic places may be the planet's true dominant life, since 'extreme' is measured against human comfort. [Where I read it](https://en.wikipedia.org/wiki/Extremophile)
 - **Octopus**: In most octopus species, the male dies soon after using a specially adapted arm to deliver sperm, and the female dies after her eggs hatch, having guarded them in a den. [Where I read it](https://en.wikipedia.org/wiki/Octopus)
