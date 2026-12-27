@@ -1,5 +1,7 @@
 # Things I learned
 
+- **Cowrie**: Cowrie shells, the shells of small sea snails, were used as money in many parts of the world, more widely than any other shell. Their trade networks linked Africa, South Asia, and East Asia. [Where I read it](https://en.wikipedia.org/wiki/Cowrie)
+- **Lithosphere**: Earth's outer rocky shell is rigid, yet over thousands of years or more it bends and springs back elastically, like a very slow spring. [Where I read it](https://en.wikipedia.org/wiki/Lithosphere)
 - **Cuckoo**: Many cuckoo species are brood parasites: they lay their eggs in the nests of other birds and leave those host parents to raise their young. [Where I read it](https://en.wikipedia.org/wiki/Cuckoo)
 - **Orogeny**: In mountain-building zones, rising magma carries lighter material upward and leaves denser material behind, so Earth's crust and uppermost mantle get sorted by composition. [Where I read it](https://en.wikipedia.org/wiki/Orogeny)
 - **Emergence**: Some properties exist only when parts interact as a whole: biologists argue that life is an emergent property of ordinary chemistry and physics, though no single atom or molecule is alive. [Where I read it](https://en.wikipedia.org/wiki/Emergence)
