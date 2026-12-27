@@ -1,5 +1,7 @@
 # Things I learned
 
+- **Bitmap**: A bitmap is an image built from a grid of pixels, each holding a color value. Its name just means a map of bits, and formats like JPEG and PNG store bitmaps too, though people rarely call them that. [Where I read it](https://en.wikipedia.org/wiki/Bitmap)
+- **Radio broadcasting**: Sound can ride on invisible radio waves, and some broadcasts are beamed down from a satellite circling high above Earth to receivers on the ground. [Where I read it](https://en.wikipedia.org/wiki/Radio_broadcasting)
 - **Elevator music**: Before the internet, background music was piped through telephone lines or radio. One broadcast once set powerful speakers in factories so workers could hear the music over the machines. [Where I read it](https://en.wikipedia.org/wiki/Elevator_music)
 - **Cambrian explosion**: About 538.8 million years ago, complex animals suddenly appear in the fossil record. Part of the reason is that they grew hard skeletons, which fossilize well, while older soft-bodied life left few traces. [Where I read it](https://en.wikipedia.org/wiki/Cambrian_explosion)
 - **Sonar**: In 1490, a tube dipped into the water let a listener hear distant ships with just their ear, centuries before sonar technology existed. [Where I read it](https://en.wikipedia.org/wiki/Sonar)
