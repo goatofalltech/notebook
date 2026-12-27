@@ -1,5 +1,7 @@
 # Things I learned
 
+- **Cuckoo**: Many cuckoo species are brood parasites: they lay their eggs in the nests of other birds and leave those host parents to raise their young. [Where I read it](https://en.wikipedia.org/wiki/Cuckoo)
+- **Orogeny**: In mountain-building zones, rising magma carries lighter material upward and leaves denser material behind, so Earth's crust and uppermost mantle get sorted by composition. [Where I read it](https://en.wikipedia.org/wiki/Orogeny)
 - **Emergence**: Some properties exist only when parts interact as a whole: biologists argue that life is an emergent property of ordinary chemistry and physics, though no single atom or molecule is alive. [Where I read it](https://en.wikipedia.org/wiki/Emergence)
 - **Wunderpus**: The wunderpus octopus, a small white and rusty-brown species, was first found in the 1980s but wasn't formally described in detail until 2006. Its name comes from the German word for 'marvel'. [Where I read it](https://en.wikipedia.org/wiki/Wunderpus)
 - **ELIZA effect**: In 1966 a simple chatbot called ELIZA imitated a psychotherapist, and many early users still believed it understood them even after being told its limits. [Where I read it](https://en.wikipedia.org/wiki/ELIZA_effect)
