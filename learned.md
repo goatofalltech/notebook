@@ -1,5 +1,7 @@
 # Things I learned
 
+- **Opportunity cost**: The true cost of any choice is the best alternative you gave up, and that can be lost time or pleasure as well as money. [Where I read it](https://en.wikipedia.org/wiki/Opportunity_cost)
+- **Message in a bottle**: Sealed bottles set adrift in the sea have served as crowdsourced science: strangers who find them help researchers track how ocean currents move. [Where I read it](https://en.wikipedia.org/wiki/Message_in_a_bottle)
 - **Fraction of variance unexplained**: Statistics gives a name to the leftover uncertainty: the fraction of a variable's spread that a regression's inputs cannot predict. It measures how much of the outcome's variation remains unexplained by the X variables. [Where I read it](https://en.wikipedia.org/wiki/Fraction_of_variance_unexplained)
 - **Economic anthropology**: Many societies once wove exchange into kinship, religion, and politics instead of treating it as a separate market, so goods moved through obligations and gifts rather than price alone. [Where I read it](https://en.wikipedia.org/wiki/Economic_anthropology)
 - **Computer terminal**: Early Teletype machines ran at only 75 baud, about ten 5-bit characters per second, and teleprinters served as paper-printing computer terminals for decades before computer screens existed. [Where I read it](https://en.wikipedia.org/wiki/Computer_terminal)
