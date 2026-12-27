@@ -1,5 +1,7 @@
 # Things I learned
 
+- **Ising model**: A flat grid of tiny magnets, each pointing up or down and nudging its neighbors to agree, can switch between ordered and disordered phases as heat changes, yet a single line of them never makes that jump. [Where I read it](https://en.wikipedia.org/wiki/Ising_model)
+- **Cognitive dissonance**: People's minds automatically work to smooth over conflicting beliefs, often without noticing. They may change a belief, explain the conflict away, or ignore facts that challenge them. [Where I read it](https://en.wikipedia.org/wiki/Cognitive_dissonance)
 - **Laughter**: Chimpanzees, gorillas and orangutans make laughter-like sounds when they are wrestled, chased or tickled, so laughing is not unique to humans. [Where I read it](https://en.wikipedia.org/wiki/Laughter)
 - **Amplitude modulation**: A radio wave can carry sound by letting its height rise and fall to match the audio signal, with the wave itself staying at a steady frequency. This creates sidebands on both sides of the carrier. [Where I read it](https://en.wikipedia.org/wiki/Amplitude_modulation)
 - **Potlatch**: On the Pacific Northwest Coast, a leader proved wealth and power at a potlatch feast by giving away or even destroying valuable possessions. Giving things up was the display of status. [Where I read it](https://en.wikipedia.org/wiki/Potlatch)
