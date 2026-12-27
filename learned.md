@@ -1,5 +1,7 @@
 # Things I learned
 
+- **Volcano**: Some volcanoes are fed by hot rising plumes that begin 3,000 kilometres deep, at the boundary between Earth's core and mantle. As a tectonic plate drifts over one, it can leave a chain of volcanic islands, like Hawaii. [Where I read it](https://en.wikipedia.org/wiki/Volcano)
+- **Wampum**: Before European contact, Northeastern Indigenous peoples wove hand-carved shell beads into belts that recorded treaties and historical events, so the beads held history much as writing does. [Where I read it](https://en.wikipedia.org/wiki/Wampum)
 - **Cowrie**: Cowrie shells, the shells of small sea snails, were used as money in many parts of the world, more widely than any other shell. Their trade networks linked Africa, South Asia, and East Asia. [Where I read it](https://en.wikipedia.org/wiki/Cowrie)
 - **Lithosphere**: Earth's outer rocky shell is rigid, yet over thousands of years or more it bends and springs back elastically, like a very slow spring. [Where I read it](https://en.wikipedia.org/wiki/Lithosphere)
 - **Cuckoo**: Many cuckoo species are brood parasites: they lay their eggs in the nests of other birds and leave those host parents to raise their young. [Where I read it](https://en.wikipedia.org/wiki/Cuckoo)
