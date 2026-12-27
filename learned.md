@@ -1,5 +1,7 @@
 # Things I learned
 
+- **Magnetoreception**: Migratory birds may sense Earth's magnetic field through a quantum effect in an eye protein called cryptochrome. That delicate effect can be scrambled by radio interference, unlike an ordinary iron compass. [Where I read it](https://en.wikipedia.org/wiki/Magnetoreception)
+- **Earth's mantle**: Earth's mantle is mostly solid rock, yet over geologic time it flows like a very thick fluid, somewhat like caramel. It fills 84% of the planet's volume. [Where I read it](https://en.wikipedia.org/wiki/Earth%27s_mantle)
 - **Sideband**: A radio message lives not in the carrier wave itself but in the frequency bands just above and below it, which modulation creates. Every form of modulation produces these sidebands. [Where I read it](https://en.wikipedia.org/wiki/Sideband)
 - **Cursor (user interface)**: A cursor is a small marker on a screen that shows exactly where your next input will go, like a blinking text bar or a mouse arrow. [Where I read it](https://en.wikipedia.org/wiki/Cursor_%28user_interface%29)
 - **Hard clam**: The hard clam, also called the quahog, lives along North America's east coast from Prince Edward Island to the Yucatán Peninsula. In the US, the word 'clam' is shared by many unrelated bivalves. [Where I read it](https://en.wikipedia.org/wiki/Hard_clam)
