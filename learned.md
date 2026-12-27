@@ -1,5 +1,7 @@
 # Things I learned
 
+- **Causal inference**: Causal inference asks what happens to an effect when its cause is deliberately changed, which is a different question from which things merely tend to occur together. [Where I read it](https://en.wikipedia.org/wiki/Causal_inference)
+- **Regression analysis**: A 'linear' regression can still draw curves: the word refers to linearity in the parameters, so adding transformed inputs like squared terms lets the fitted line take many non-linear shapes. [Where I read it](https://en.wikipedia.org/wiki/Regression_analysis)
 - **Bioluminescence**: Light-making has evolved independently at least 94 times in life's history, and the first glowing animals, octocorals, appeared some 540 million years ago. [Where I read it](https://en.wikipedia.org/wiki/Bioluminescence)
 - **Escalation of commitment**: People often keep pouring money and effort into a failing plan just because they already spent on it, even though those sunk costs can never be recovered. [Where I read it](https://en.wikipedia.org/wiki/Escalation_of_commitment)
 - **Opportunity cost**: The true cost of any choice is the best alternative you gave up, and that can be lost time or pleasure as well as money. [Where I read it](https://en.wikipedia.org/wiki/Opportunity_cost)
