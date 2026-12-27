@@ -1,5 +1,7 @@
 # Things I learned
 
+- **Potlatch**: On the Pacific Northwest Coast, a leader proved wealth and power at a potlatch feast by giving away or even destroying valuable possessions. Giving things up was the display of status. [Where I read it](https://en.wikipedia.org/wiki/Potlatch)
+- **Slime mold**: Physarum polycephalum, a slime mold with no brain, has been used to simulate traffic networks, and slime molds show behaviors seen in animals that have brains. [Where I read it](https://en.wikipedia.org/wiki/Slime_mold)
 - **Variance**: If you generate an endless stream of observations from a probability distribution, the sample variance of those observations matches the variance calculated directly from the distribution's own formula. [Where I read it](https://en.wikipedia.org/wiki/Variance)
 - **Etiology**: Etiology's name comes from Greek for 'cause' plus 'study of.' Where facts are unknown, people have long told origin myths to supply the missing causes. [Where I read it](https://en.wikipedia.org/wiki/Etiology)
 - **Conway's Game of Life**: A game with no players and no win condition runs on one simple rule: each cell lives or dies based only on its eight neighbours. Yet patterns emerge that stay still, blink, or travel across the grid. [Where I read it](https://en.wikipedia.org/wiki/Conway%27s_Game_of_Life)
