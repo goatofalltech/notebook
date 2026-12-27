@@ -1,5 +1,7 @@
 # Things I learned
 
+- **Complex system**: In some complex systems a tiny nudge can trigger an enormous change, while a huge push can barely alter the system at all. [Where I read it](https://en.wikipedia.org/wiki/Complex_system)
+- **Veneridae**: Venus clams, the Veneridae family, include over 500 living saltwater species, ranging from tiny to large, and most of them are edible. [Where I read it](https://en.wikipedia.org/wiki/Veneridae)
 - **Magnetoreception**: Migratory birds may sense Earth's magnetic field through a quantum effect in an eye protein called cryptochrome. That delicate effect can be scrambled by radio interference, unlike an ordinary iron compass. [Where I read it](https://en.wikipedia.org/wiki/Magnetoreception)
 - **Earth's mantle**: Earth's mantle is mostly solid rock, yet over geologic time it flows like a very thick fluid, somewhat like caramel. It fills 84% of the planet's volume. [Where I read it](https://en.wikipedia.org/wiki/Earth%27s_mantle)
 - **Sideband**: A radio message lives not in the carrier wave itself but in the frequency bands just above and below it, which modulation creates. Every form of modulation produces these sidebands. [Where I read it](https://en.wikipedia.org/wiki/Sideband)
