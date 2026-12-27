@@ -1,5 +1,7 @@
 # Things I learned
 
+- **Rai stones**: On the Yap islands, huge stone disks too heavy to move changed hands just by adding the new owner to the stone's spoken history, so ownership lived in oral tradition rather than in the stone's location. [Where I read it](https://en.wikipedia.org/wiki/Rai_stones)
+- **Amoeba**: Amoeboid cells, which change shape by extending pseudopods, show up in every major lineage of complex life, including fungi, algae, and animals, not just single-celled protists. [Where I read it](https://en.wikipedia.org/wiki/Amoeba)
 - **Probability distribution**: A coin toss can be written as a random variable that equals 1 for heads and 0 for tails. For a fair coin, its whole probability distribution is just two numbers: 1/2 for each outcome. [Where I read it](https://en.wikipedia.org/wiki/Probability_distribution)
 - **Tardigrade**: Tardigrades, water bears about 0.5 mm long, can survive extreme temperatures, pressures, radiation, and even exposure to outer space, conditions that would quickly kill most other life. [Where I read it](https://en.wikipedia.org/wiki/Tardigrade)
 - **Ising model**: A flat grid of tiny magnets, each pointing up or down and nudging its neighbors to agree, can switch between ordered and disordered phases as heat changes, yet a single line of them never makes that jump. [Where I read it](https://en.wikipedia.org/wiki/Ising_model)
