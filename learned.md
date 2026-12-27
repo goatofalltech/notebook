@@ -1,5 +1,7 @@
 # Things I learned
 
+- **Probability distribution**: A coin toss can be written as a random variable that equals 1 for heads and 0 for tails. For a fair coin, its whole probability distribution is just two numbers: 1/2 for each outcome. [Where I read it](https://en.wikipedia.org/wiki/Probability_distribution)
+- **Tardigrade**: Tardigrades, water bears about 0.5 mm long, can survive extreme temperatures, pressures, radiation, and even exposure to outer space, conditions that would quickly kill most other life. [Where I read it](https://en.wikipedia.org/wiki/Tardigrade)
 - **Ising model**: A flat grid of tiny magnets, each pointing up or down and nudging its neighbors to agree, can switch between ordered and disordered phases as heat changes, yet a single line of them never makes that jump. [Where I read it](https://en.wikipedia.org/wiki/Ising_model)
 - **Cognitive dissonance**: People's minds automatically work to smooth over conflicting beliefs, often without noticing. They may change a belief, explain the conflict away, or ignore facts that challenge them. [Where I read it](https://en.wikipedia.org/wiki/Cognitive_dissonance)
 - **Laughter**: Chimpanzees, gorillas and orangutans make laughter-like sounds when they are wrestled, chased or tickled, so laughing is not unique to humans. [Where I read it](https://en.wikipedia.org/wiki/Laughter)
