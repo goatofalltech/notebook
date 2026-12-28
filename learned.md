@@ -1,5 +1,7 @@
 # Things I learned
 
+- **Oral tradition**: Some societies kept their knowledge alive in people called 'walking libraries,' who memorized laws, histories and songs and often performed them aloud for the next generation. [Where I read it](https://en.wikipedia.org/wiki/Oral_tradition)
+- **Pseudopodia**: Some amoeba-like cells extend long, thin pseudopods held up by bundles of microtubules, and these arms react quickly when they touch something. [Where I read it](https://en.wikipedia.org/wiki/Pseudopodia)
 - **Zeno's paradoxes**: An ancient thinker argued that a fast runner can never catch a slow tortoise with a head start, because the gap can be split into infinitely many smaller steps, each needing its own time. [Where I read it](https://en.wikipedia.org/wiki/Zeno%27s_paradoxes)
 - **Ampullae of Lorenzini**: Sharks, rays and a few other fish have a network of mucus-filled pores in their skin that sense electric fields. These electroreceptors evolved from the lateral line organs of early vertebrates. [Where I read it](https://en.wikipedia.org/wiki/Ampullae_of_Lorenzini)
 - **Mollusca**: Squid, octopuses and cuttlefish are among the most neurologically advanced invertebrates, and the giant or colossal squid is the largest known living invertebrate. [Where I read it](https://en.wikipedia.org/wiki/Mollusca)
