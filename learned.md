@@ -1,5 +1,7 @@
 # Things I learned
 
+- **Tickling**: In 1897, two psychologists found that a tickle is really two different things. The very light kind, called knismesis, usually causes twitching and sometimes an itch, but not laughter. [Where I read it](https://en.wikipedia.org/wiki/Tickling)
+- **Sleep**: Sleep is so ancient that it likely goes back hundreds of millions of years across animals. It may have started as the brain's way of cleansing itself of waste, including removing amyloid. [Where I read it](https://en.wikipedia.org/wiki/Sleep)
 - **Electromagnetic spectrum**: Gamma rays are electromagnetic waves with wavelengths much smaller than an atomic nucleus, while radio waves at the other end can stretch thousands of kilometers. [Where I read it](https://en.wikipedia.org/wiki/Electromagnetic_spectrum)
 - **Blue-ringed octopus**: A blue-ringed octopus is only 12 to 20 cm long, yet its venom, containing the neurotoxin tetrodotoxin, makes it one of the world's most venomous sea animals. Its rings flash blue when it is threatened. [Where I read it](https://en.wikipedia.org/wiki/Blue-ringed_octopus)
 - **Scree**: Hikers tell scree and talus apart by size: scree is loose rock no bigger than a fist, which you can boot-ski down, while larger talus is crossed by boulder hopping. [Where I read it](https://en.wikipedia.org/wiki/Scree)
