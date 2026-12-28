@@ -1,5 +1,7 @@
 # Things I learned
 
+- **Halting problem**: No program can perfectly predict whether every other program will eventually stop, because you can always build a troublemaker program that does the opposite of whatever the predictor says it will do. [Where I read it](https://en.wikipedia.org/wiki/Halting_problem)
+- **Biodegradation**: Nearly every chemical compound and material can eventually be broken down by microorganisms, and time is the only real limit. Vegetables may vanish in days, while some plastics take far longer. [Where I read it](https://en.wikipedia.org/wiki/Biodegradation)
 - **Coral reef**: Coral reefs cover less than 0.1% of the ocean, yet they are home to at least 25% of all marine species, making them one of the most crowded homes in the sea. [Where I read it](https://en.wikipedia.org/wiki/Coral_reef)
 - **Alpine ibex**: Hunters drove the Alpine ibex down to fewer than 100 animals, all in one Italian park, yet it was later reintroduced across parts of its old range and is now rated least concern. [Where I read it](https://en.wikipedia.org/wiki/Alpine_ibex)
 - **Oral tradition**: Some societies kept their knowledge alive in people called 'walking libraries,' who memorized laws, histories and songs and often performed them aloud for the next generation. [Where I read it](https://en.wikipedia.org/wiki/Oral_tradition)
