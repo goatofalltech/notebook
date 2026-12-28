@@ -1,5 +1,7 @@
 # Things I learned
 
+- **Ice sheet**: An ice sheet's base can be warmer than its frozen surface because of heat from Earth's interior. Meltwater there lubricates the ice, carving fast-flowing channels called ice streams. [Where I read it](https://en.wikipedia.org/wiki/Ice_sheet)
+- **Khumbu Icefall**: The Khumbu Icefall is a tumbling wall of glacier ice at 5,486 metres (17,999 ft) on Everest's Nepalese slopes, and it counts among the most dangerous parts of the South Col route to the summit. [Where I read it](https://en.wikipedia.org/wiki/Khumbu_Icefall)
 - **Survivorship bias**: Studying only what survived can make things look better than they were, because the failures drop out of the records. Companies that went under vanish from financial analyses, so the winners seem to be the whole picture. [Where I read it](https://en.wikipedia.org/wiki/Survivorship_bias)
 - **Phagocytosis**: A cell can swallow a particle at least 0.5 micrometers wide by wrapping its own membrane around it. The meal is sealed inside an internal bubble called a phagosome, where it gets digested. [Where I read it](https://en.wikipedia.org/wiki/Phagocytosis)
 - **Coelacanth**: Coelacanths were thought to have vanished about 66 million years ago, yet a living one was caught off South Africa in 1938. [Where I read it](https://en.wikipedia.org/wiki/Coelacanth)
