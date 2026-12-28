@@ -1,5 +1,7 @@
 # Things I learned
 
+- **Coelacanth**: Coelacanths were thought to have vanished about 66 million years ago, yet a living one was caught off South Africa in 1938. [Where I read it](https://en.wikipedia.org/wiki/Coelacanth)
+- **Random walk**: A walker starting at 0 on the number line, stepping +1 or -1 with equal chance at each move, traces the simplest random walk. The same pattern describes a molecule jostling through a liquid or gas. [Where I read it](https://en.wikipedia.org/wiki/Random_walk)
 - **Mycoremediation**: Some fungi can break down pollutants in freezing or radioactive environments, places where ordinary cleanup methods are too costly or simply cannot be used. [Where I read it](https://en.wikipedia.org/wiki/Mycoremediation)
 - **Mount Everest**: Everest's full height is measured from the geoid, which approximates sea level, so climbing its entire height would mean starting at the Bay of Bengal coast, almost 700 km away. [Where I read it](https://en.wikipedia.org/wiki/Mount_Everest)
 - **Death zone**: Above about 8,000 m, the air pressure falls below 356 millibars, compared with 1013.25 at sea level, so the thin air cannot keep a human alive for long without extra oxygen. [Where I read it](https://en.wikipedia.org/wiki/Death_zone)
