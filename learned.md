@@ -1,5 +1,7 @@
 # Things I learned
 
+- **Itch**: Itch and pain travel along the same nerve fibers and pathways to the brain, yet they trigger opposite reflexes: pain makes you pull away, while an itch makes you scratch. [Where I read it](https://en.wikipedia.org/wiki/Itch)
+- **Sturgeon**: Sturgeon belong to a fish lineage that goes back to the Early Jurassic, some 174 to 201 million years ago, so these scaleless, bony fish are living links to a very ancient world. [Where I read it](https://en.wikipedia.org/wiki/Sturgeon)
 - **Halting problem**: No program can perfectly predict whether every other program will eventually stop, because you can always build a troublemaker program that does the opposite of whatever the predictor says it will do. [Where I read it](https://en.wikipedia.org/wiki/Halting_problem)
 - **Biodegradation**: Nearly every chemical compound and material can eventually be broken down by microorganisms, and time is the only real limit. Vegetables may vanish in days, while some plastics take far longer. [Where I read it](https://en.wikipedia.org/wiki/Biodegradation)
 - **Coral reef**: Coral reefs cover less than 0.1% of the ocean, yet they are home to at least 25% of all marine species, making them one of the most crowded homes in the sea. [Where I read it](https://en.wikipedia.org/wiki/Coral_reef)
