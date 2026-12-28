@@ -1,5 +1,7 @@
 # Things I learned
 
+- **Roadrunner**: Roadrunners can fly but usually escape predators on foot instead, and some have been measured running at 32 km/h (20 mph) on the ground. [Where I read it](https://en.wikipedia.org/wiki/Roadrunner)
+- **Lost and found**: Lost and found offices, often near the entrances of museums, amusement parks and schools, hold items strangers turned in, try to reach owners through any personal details, then sell, give away or discard what remains after a while. [Where I read it](https://en.wikipedia.org/wiki/Lost_and_found)
 - **Complex system**: In some complex systems a tiny nudge can trigger an enormous change, while a huge push can barely alter the system at all. [Where I read it](https://en.wikipedia.org/wiki/Complex_system)
 - **Veneridae**: Venus clams, the Veneridae family, include over 500 living saltwater species, ranging from tiny to large, and most of them are edible. [Where I read it](https://en.wikipedia.org/wiki/Veneridae)
 - **Magnetoreception**: Migratory birds may sense Earth's magnetic field through a quantum effect in an eye protein called cryptochrome. That delicate effect can be scrambled by radio interference, unlike an ordinary iron compass. [Where I read it](https://en.wikipedia.org/wiki/Magnetoreception)
