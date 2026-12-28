@@ -1,5 +1,7 @@
 # Things I learned
 
+- **Stochastic process**: The Wiener (Brownian motion) and Poisson processes, central to random-process theory, were invented repeatedly and independently in different countries and settings, both before and after their famous early uses. [Where I read it](https://en.wikipedia.org/wiki/Stochastic_process)
+- **Mountaineering**: Unlike most sports, mountaineering has no widely applied formal rules or governing body, so climbers follow many different techniques and philosophies instead. [Where I read it](https://en.wikipedia.org/wiki/Mountaineering)
 - **Ice sheet**: An ice sheet's base can be warmer than its frozen surface because of heat from Earth's interior. Meltwater there lubricates the ice, carving fast-flowing channels called ice streams. [Where I read it](https://en.wikipedia.org/wiki/Ice_sheet)
 - **Khumbu Icefall**: The Khumbu Icefall is a tumbling wall of glacier ice at 5,486 metres (17,999 ft) on Everest's Nepalese slopes, and it counts among the most dangerous parts of the South Col route to the summit. [Where I read it](https://en.wikipedia.org/wiki/Khumbu_Icefall)
 - **Survivorship bias**: Studying only what survived can make things look better than they were, because the failures drop out of the records. Companies that went under vanish from financial analyses, so the winners seem to be the whole picture. [Where I read it](https://en.wikipedia.org/wiki/Survivorship_bias)
