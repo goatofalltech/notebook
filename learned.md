@@ -1,5 +1,7 @@
 # Things I learned
 
+- **Death zone**: Above about 8,000 m, the air pressure falls below 356 millibars, compared with 1013.25 at sea level, so the thin air cannot keep a human alive for long without extra oxygen. [Where I read it](https://en.wikipedia.org/wiki/Death_zone)
+- **Operations research**: Operations research began in military planning before World War II, and its math for finding the best or near-best decisions now works across many industries. [Where I read it](https://en.wikipedia.org/wiki/Operations_research)
 - **Living fossil**: Some living fossil genera still share more than 80% of their genomes identical, even though they diverged more than 100 million years ago. [Where I read it](https://en.wikipedia.org/wiki/Living_fossil)
 - **Glacier**: Glaciers look blue because the pressure of their own weight squeezes out the air bubbles that make ice white, and water molecules absorb other colors more readily than blue. [Where I read it](https://en.wikipedia.org/wiki/Glacier)
 - **Ionizing radiation**: Ionizing radiation is normally invisible to our senses, but very high-energy particles can make water glow visibly, an effect called Cherenkov radiation. [Where I read it](https://en.wikipedia.org/wiki/Ionizing_radiation)
