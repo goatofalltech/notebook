@@ -1,5 +1,7 @@
 # Things I learned
 
+- **Zeno's paradoxes**: An ancient thinker argued that a fast runner can never catch a slow tortoise with a head start, because the gap can be split into infinitely many smaller steps, each needing its own time. [Where I read it](https://en.wikipedia.org/wiki/Zeno%27s_paradoxes)
+- **Ampullae of Lorenzini**: Sharks, rays and a few other fish have a network of mucus-filled pores in their skin that sense electric fields. These electroreceptors evolved from the lateral line organs of early vertebrates. [Where I read it](https://en.wikipedia.org/wiki/Ampullae_of_Lorenzini)
 - **Mollusca**: Squid, octopuses and cuttlefish are among the most neurologically advanced invertebrates, and the giant or colossal squid is the largest known living invertebrate. [Where I read it](https://en.wikipedia.org/wiki/Mollusca)
 - **Leap second**: Between 1972 and 2016, 27 extra seconds were added to civil clocks so they could keep pace with the Earth's slowing, irregular spin, even though atomic clocks alone tick perfectly steadily. [Where I read it](https://en.wikipedia.org/wiki/Leap_second)
 - **Bioremediation**: Some microbes can eat away at oily hydrocarbon pollutants until little is left but carbon dioxide and water. Heavy metals can't be broken down this way, though. [Where I read it](https://en.wikipedia.org/wiki/Bioremediation)
