@@ -1,5 +1,7 @@
 # Things I learned
 
+- **Tally stick**: Tally sticks began as animal bones carved with notches in the Upper Palaeolithic. Notched sticks later became so central to financial and legal records that they even served as currency. [Where I read it](https://en.wikipedia.org/wiki/Tally_stick)
+- **Cosmic ray**: Cosmic rays are particles that streak through space at nearly the speed of light, coming from the Sun and distant galaxies. Most are deflected back into space by Earth's magnetic field before they reach the surface. [Where I read it](https://en.wikipedia.org/wiki/Cosmic_ray)
 - **Stochastic process**: The Wiener (Brownian motion) and Poisson processes, central to random-process theory, were invented repeatedly and independently in different countries and settings, both before and after their famous early uses. [Where I read it](https://en.wikipedia.org/wiki/Stochastic_process)
 - **Mountaineering**: Unlike most sports, mountaineering has no widely applied formal rules or governing body, so climbers follow many different techniques and philosophies instead. [Where I read it](https://en.wikipedia.org/wiki/Mountaineering)
 - **Ice sheet**: An ice sheet's base can be warmer than its frozen surface because of heat from Earth's interior. Meltwater there lubricates the ice, carving fast-flowing channels called ice streams. [Where I read it](https://en.wikipedia.org/wiki/Ice_sheet)
