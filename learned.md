@@ -1,5 +1,7 @@
 # Things I learned
 
+- **Coral reef**: Coral reefs cover less than 0.1% of the ocean, yet they are home to at least 25% of all marine species, making them one of the most crowded homes in the sea. [Where I read it](https://en.wikipedia.org/wiki/Coral_reef)
+- **Alpine ibex**: Hunters drove the Alpine ibex down to fewer than 100 animals, all in one Italian park, yet it was later reintroduced across parts of its old range and is now rated least concern. [Where I read it](https://en.wikipedia.org/wiki/Alpine_ibex)
 - **Oral tradition**: Some societies kept their knowledge alive in people called 'walking libraries,' who memorized laws, histories and songs and often performed them aloud for the next generation. [Where I read it](https://en.wikipedia.org/wiki/Oral_tradition)
 - **Pseudopodia**: Some amoeba-like cells extend long, thin pseudopods held up by bundles of microtubules, and these arms react quickly when they touch something. [Where I read it](https://en.wikipedia.org/wiki/Pseudopodia)
 - **Zeno's paradoxes**: An ancient thinker argued that a fast runner can never catch a slow tortoise with a head start, because the gap can be split into infinitely many smaller steps, each needing its own time. [Where I read it](https://en.wikipedia.org/wiki/Zeno%27s_paradoxes)
