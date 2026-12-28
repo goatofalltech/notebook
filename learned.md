@@ -1,5 +1,7 @@
 # Things I learned
 
+- **Survivorship bias**: Studying only what survived can make things look better than they were, because the failures drop out of the records. Companies that went under vanish from financial analyses, so the winners seem to be the whole picture. [Where I read it](https://en.wikipedia.org/wiki/Survivorship_bias)
+- **Phagocytosis**: A cell can swallow a particle at least 0.5 micrometers wide by wrapping its own membrane around it. The meal is sealed inside an internal bubble called a phagosome, where it gets digested. [Where I read it](https://en.wikipedia.org/wiki/Phagocytosis)
 - **Coelacanth**: Coelacanths were thought to have vanished about 66 million years ago, yet a living one was caught off South Africa in 1938. [Where I read it](https://en.wikipedia.org/wiki/Coelacanth)
 - **Random walk**: A walker starting at 0 on the number line, stepping +1 or -1 with equal chance at each move, traces the simplest random walk. The same pattern describes a molecule jostling through a liquid or gas. [Where I read it](https://en.wikipedia.org/wiki/Random_walk)
 - **Mycoremediation**: Some fungi can break down pollutants in freezing or radioactive environments, places where ordinary cleanup methods are too costly or simply cannot be used. [Where I read it](https://en.wikipedia.org/wiki/Mycoremediation)
