@@ -1,5 +1,7 @@
 # Things I learned
 
+- **Ginkgo biloba**: The ginkgo tree is the last living species of its entire order, a lineage that first appeared over 290 million years ago. Its close fossil relatives date back about 170 million years. [Where I read it](https://en.wikipedia.org/wiki/Ginkgo_biloba)
+- **Paddlefish**: Paddlefish have a long snout called a rostrum that senses the faint electric fields of prey, letting them find food in murky water where they cannot see. [Where I read it](https://en.wikipedia.org/wiki/Paddlefish)
 - **Tally stick**: Tally sticks began as animal bones carved with notches in the Upper Palaeolithic. Notched sticks later became so central to financial and legal records that they even served as currency. [Where I read it](https://en.wikipedia.org/wiki/Tally_stick)
 - **Cosmic ray**: Cosmic rays are particles that streak through space at nearly the speed of light, coming from the Sun and distant galaxies. Most are deflected back into space by Earth's magnetic field before they reach the surface. [Where I read it](https://en.wikipedia.org/wiki/Cosmic_ray)
 - **Stochastic process**: The Wiener (Brownian motion) and Poisson processes, central to random-process theory, were invented repeatedly and independently in different countries and settings, both before and after their famous early uses. [Where I read it](https://en.wikipedia.org/wiki/Stochastic_process)
