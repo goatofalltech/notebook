@@ -1,5 +1,7 @@
 # Things I learned
 
+- **Scree**: Hikers tell scree and talus apart by size: scree is loose rock no bigger than a fist, which you can boot-ski down, while larger talus is crossed by boulder hopping. [Where I read it](https://en.wikipedia.org/wiki/Scree)
+- **Archaea**: Archaea were once classed as bacteria, yet they may be the ancestors of eukaryotes, so the lineage of complex cells like ours may run back through these microbes. [Where I read it](https://en.wikipedia.org/wiki/Archaea)
 - **Roadrunner**: Roadrunners can fly but usually escape predators on foot instead, and some have been measured running at 32 km/h (20 mph) on the ground. [Where I read it](https://en.wikipedia.org/wiki/Roadrunner)
 - **Lost and found**: Lost and found offices, often near the entrances of museums, amusement parks and schools, hold items strangers turned in, try to reach owners through any personal details, then sell, give away or discard what remains after a while. [Where I read it](https://en.wikipedia.org/wiki/Lost_and_found)
 - **Complex system**: In some complex systems a tiny nudge can trigger an enormous change, while a huge push can barely alter the system at all. [Where I read it](https://en.wikipedia.org/wiki/Complex_system)
