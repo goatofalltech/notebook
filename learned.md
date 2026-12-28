@@ -1,5 +1,7 @@
 # Things I learned
 
+- **Bioremediation**: Some microbes can eat away at oily hydrocarbon pollutants until little is left but carbon dioxide and water. Heavy metals can't be broken down this way, though. [Where I read it](https://en.wikipedia.org/wiki/Bioremediation)
+- **Hibernation**: Female black bears give birth during their winter hibernation, and over the long sleep they burn stored fat and lose 15–27% of their pre-hibernation weight. [Where I read it](https://en.wikipedia.org/wiki/Hibernation)
 - **Queueing theory**: Mathematicians can build models that predict how long waiting lines will grow and how long people will wait in them. The idea began with modeling incoming phone calls. [Where I read it](https://en.wikipedia.org/wiki/Queueing_theory)
 - **Probability theory**: Single random events cannot be predicted perfectly, yet probability theory finds order in them. The law of large numbers and the central limit theorem describe how random outcomes behave over many trials. [Where I read it](https://en.wikipedia.org/wiki/Probability_theory)
 - **Tickling**: In 1897, two psychologists found that a tickle is really two different things. The very light kind, called knismesis, usually causes twitching and sometimes an itch, but not laughter. [Where I read it](https://en.wikipedia.org/wiki/Tickling)
