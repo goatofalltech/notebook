@@ -1,5 +1,7 @@
 # Things I learned
 
+- **Mycoremediation**: Some fungi can break down pollutants in freezing or radioactive environments, places where ordinary cleanup methods are too costly or simply cannot be used. [Where I read it](https://en.wikipedia.org/wiki/Mycoremediation)
+- **Mount Everest**: Everest's full height is measured from the geoid, which approximates sea level, so climbing its entire height would mean starting at the Bay of Bengal coast, almost 700 km away. [Where I read it](https://en.wikipedia.org/wiki/Mount_Everest)
 - **Death zone**: Above about 8,000 m, the air pressure falls below 356 millibars, compared with 1013.25 at sea level, so the thin air cannot keep a human alive for long without extra oxygen. [Where I read it](https://en.wikipedia.org/wiki/Death_zone)
 - **Operations research**: Operations research began in military planning before World War II, and its math for finding the best or near-best decisions now works across many industries. [Where I read it](https://en.wikipedia.org/wiki/Operations_research)
 - **Living fossil**: Some living fossil genera still share more than 80% of their genomes identical, even though they diverged more than 100 million years ago. [Where I read it](https://en.wikipedia.org/wiki/Living_fossil)
