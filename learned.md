@@ -1,5 +1,7 @@
 # Things I learned
 
+- **Electromagnetic spectrum**: Gamma rays are electromagnetic waves with wavelengths much smaller than an atomic nucleus, while radio waves at the other end can stretch thousands of kilometers. [Where I read it](https://en.wikipedia.org/wiki/Electromagnetic_spectrum)
+- **Blue-ringed octopus**: A blue-ringed octopus is only 12 to 20 cm long, yet its venom, containing the neurotoxin tetrodotoxin, makes it one of the world's most venomous sea animals. Its rings flash blue when it is threatened. [Where I read it](https://en.wikipedia.org/wiki/Blue-ringed_octopus)
 - **Scree**: Hikers tell scree and talus apart by size: scree is loose rock no bigger than a fist, which you can boot-ski down, while larger talus is crossed by boulder hopping. [Where I read it](https://en.wikipedia.org/wiki/Scree)
 - **Archaea**: Archaea were once classed as bacteria, yet they may be the ancestors of eukaryotes, so the lineage of complex cells like ours may run back through these microbes. [Where I read it](https://en.wikipedia.org/wiki/Archaea)
 - **Roadrunner**: Roadrunners can fly but usually escape predators on foot instead, and some have been measured running at 32 km/h (20 mph) on the ground. [Where I read it](https://en.wikipedia.org/wiki/Roadrunner)
