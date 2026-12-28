@@ -1,5 +1,7 @@
 # Things I learned
 
+- **Ionizing radiation**: Ionizing radiation is normally invisible to our senses, but very high-energy particles can make water glow visibly, an effect called Cherenkov radiation. [Where I read it](https://en.wikipedia.org/wiki/Ionizing_radiation)
+- **Earth's rotation**: Melting polar ice can make Earth spin faster. As the poles lose weight, the planet becomes rounder and its mass moves closer to its center, and like a figure skater pulling in their arms, it turns more quickly. [Where I read it](https://en.wikipedia.org/wiki/Earth%27s_rotation)
 - **Crow**: A group of crows is called a 'murder', one of the strangest collective names in the animal world. [Where I read it](https://en.wikipedia.org/wiki/Crow)
 - **Nociception**: Special sensor cells called nociceptors pick up harmful things like chili heat, cutting, crushing, or extreme temperatures, turn them into signals, and send those signals along nerves to the brain. [Where I read it](https://en.wikipedia.org/wiki/Nociception)
 - **Griot**: Some West African histories survived for hundreds of years without being written down. Griots memorized them and told them aloud in poetry and music, which made them easy to remember and pass on. [Where I read it](https://en.wikipedia.org/wiki/Griot)
