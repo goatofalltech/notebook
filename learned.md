@@ -1,5 +1,7 @@
 # Things I learned
 
+- **Griot**: Some West African histories survived for hundreds of years without being written down. Griots memorized them and told them aloud in poetry and music, which made them easy to remember and pass on. [Where I read it](https://en.wikipedia.org/wiki/Griot)
+- **Petrichor**: The smell of rain on dry ground is named from two Greek words, one meaning 'rock' and the other 'ichor,' the golden fluid said to flow in the veins of the gods. [Where I read it](https://en.wikipedia.org/wiki/Petrichor)
 - **Itch**: Itch and pain travel along the same nerve fibers and pathways to the brain, yet they trigger opposite reflexes: pain makes you pull away, while an itch makes you scratch. [Where I read it](https://en.wikipedia.org/wiki/Itch)
 - **Sturgeon**: Sturgeon belong to a fish lineage that goes back to the Early Jurassic, some 174 to 201 million years ago, so these scaleless, bony fish are living links to a very ancient world. [Where I read it](https://en.wikipedia.org/wiki/Sturgeon)
 - **Halting problem**: No program can perfectly predict whether every other program will eventually stop, because you can always build a troublemaker program that does the opposite of whatever the predictor says it will do. [Where I read it](https://en.wikipedia.org/wiki/Halting_problem)
