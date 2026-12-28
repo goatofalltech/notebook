@@ -1,5 +1,7 @@
 # Things I learned
 
+- **Queueing theory**: Mathematicians can build models that predict how long waiting lines will grow and how long people will wait in them. The idea began with modeling incoming phone calls. [Where I read it](https://en.wikipedia.org/wiki/Queueing_theory)
+- **Probability theory**: Single random events cannot be predicted perfectly, yet probability theory finds order in them. The law of large numbers and the central limit theorem describe how random outcomes behave over many trials. [Where I read it](https://en.wikipedia.org/wiki/Probability_theory)
 - **Tickling**: In 1897, two psychologists found that a tickle is really two different things. The very light kind, called knismesis, usually causes twitching and sometimes an itch, but not laughter. [Where I read it](https://en.wikipedia.org/wiki/Tickling)
 - **Sleep**: Sleep is so ancient that it likely goes back hundreds of millions of years across animals. It may have started as the brain's way of cleansing itself of waste, including removing amyloid. [Where I read it](https://en.wikipedia.org/wiki/Sleep)
 - **Electromagnetic spectrum**: Gamma rays are electromagnetic waves with wavelengths much smaller than an atomic nucleus, while radio waves at the other end can stretch thousands of kilometers. [Where I read it](https://en.wikipedia.org/wiki/Electromagnetic_spectrum)
