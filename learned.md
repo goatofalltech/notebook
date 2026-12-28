@@ -1,5 +1,7 @@
 # Things I learned
 
+- **Living fossil**: Some living fossil genera still share more than 80% of their genomes identical, even though they diverged more than 100 million years ago. [Where I read it](https://en.wikipedia.org/wiki/Living_fossil)
+- **Glacier**: Glaciers look blue because the pressure of their own weight squeezes out the air bubbles that make ice white, and water molecules absorb other colors more readily than blue. [Where I read it](https://en.wikipedia.org/wiki/Glacier)
 - **Ionizing radiation**: Ionizing radiation is normally invisible to our senses, but very high-energy particles can make water glow visibly, an effect called Cherenkov radiation. [Where I read it](https://en.wikipedia.org/wiki/Ionizing_radiation)
 - **Earth's rotation**: Melting polar ice can make Earth spin faster. As the poles lose weight, the planet becomes rounder and its mass moves closer to its center, and like a figure skater pulling in their arms, it turns more quickly. [Where I read it](https://en.wikipedia.org/wiki/Earth%27s_rotation)
 - **Crow**: A group of crows is called a 'murder', one of the strangest collective names in the animal world. [Where I read it](https://en.wikipedia.org/wiki/Crow)
