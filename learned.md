@@ -1,5 +1,7 @@
 # Things I learned
 
+- **Crow**: A group of crows is called a 'murder', one of the strangest collective names in the animal world. [Where I read it](https://en.wikipedia.org/wiki/Crow)
+- **Nociception**: Special sensor cells called nociceptors pick up harmful things like chili heat, cutting, crushing, or extreme temperatures, turn them into signals, and send those signals along nerves to the brain. [Where I read it](https://en.wikipedia.org/wiki/Nociception)
 - **Griot**: Some West African histories survived for hundreds of years without being written down. Griots memorized them and told them aloud in poetry and music, which made them easy to remember and pass on. [Where I read it](https://en.wikipedia.org/wiki/Griot)
 - **Petrichor**: The smell of rain on dry ground is named from two Greek words, one meaning 'rock' and the other 'ichor,' the golden fluid said to flow in the veins of the gods. [Where I read it](https://en.wikipedia.org/wiki/Petrichor)
 - **Itch**: Itch and pain travel along the same nerve fibers and pathways to the brain, yet they trigger opposite reflexes: pain makes you pull away, while an itch makes you scratch. [Where I read it](https://en.wikipedia.org/wiki/Itch)
