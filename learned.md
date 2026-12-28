@@ -1,5 +1,7 @@
 # Things I learned
 
+- **Mollusca**: Squid, octopuses and cuttlefish are among the most neurologically advanced invertebrates, and the giant or colossal squid is the largest known living invertebrate. [Where I read it](https://en.wikipedia.org/wiki/Mollusca)
+- **Leap second**: Between 1972 and 2016, 27 extra seconds were added to civil clocks so they could keep pace with the Earth's slowing, irregular spin, even though atomic clocks alone tick perfectly steadily. [Where I read it](https://en.wikipedia.org/wiki/Leap_second)
 - **Bioremediation**: Some microbes can eat away at oily hydrocarbon pollutants until little is left but carbon dioxide and water. Heavy metals can't be broken down this way, though. [Where I read it](https://en.wikipedia.org/wiki/Bioremediation)
 - **Hibernation**: Female black bears give birth during their winter hibernation, and over the long sleep they burn stored fat and lose 15–27% of their pre-hibernation weight. [Where I read it](https://en.wikipedia.org/wiki/Hibernation)
 - **Queueing theory**: Mathematicians can build models that predict how long waiting lines will grow and how long people will wait in them. The idea began with modeling incoming phone calls. [Where I read it](https://en.wikipedia.org/wiki/Queueing_theory)
