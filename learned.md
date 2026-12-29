@@ -1,5 +1,7 @@
 # Things I learned
 
+- **Stabilizing selection**: Nature often keeps traits steady by weeding out the extremes, so the most average versions of a trait are the ones that leave the most descendants. [Where I read it](https://en.wikipedia.org/wiki/Stabilizing_selection)
+- **Action potential**: A nerve signal can flip a cell's voltage in under one millisecond, yet because only a tiny number of ions cross the membrane, the ion concentrations on each side barely change. [Where I read it](https://en.wikipedia.org/wiki/Action_potential)
 - **Bristlecone pine**: One bristlecone pine, Pinus longaeva, is more than 4,800 years old, making it the oldest known individual of any species, and it thrives in rocky, almost rainless soil where most plants cannot grow. [Where I read it](https://en.wikipedia.org/wiki/Bristlecone_pine)
 - **Aurora**: Auroras are glowing light shows made when particles from the Sun strike oxygen and nitrogen high in the air. Similar lights also shine on other planets, brown dwarfs, comets and some moons. [Where I read it](https://en.wikipedia.org/wiki/Aurora)
 - **Magnetosphere**: A planet's magnetic field forms a protective bubble around it. Far from the planet, the solar wind, a stream of charged gas from the Sun, bends the field lines out of their simple shape. [Where I read it](https://en.wikipedia.org/wiki/Magnetosphere)
