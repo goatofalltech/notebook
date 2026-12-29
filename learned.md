@@ -1,5 +1,7 @@
 # Things I learned
 
+- **Monte Carlo method**: Some problems with fixed, exact answers can be solved by using randomness: repeating random sampling many times produces approximate numerical results, even for problems too complex for direct math. [Where I read it](https://en.wikipedia.org/wiki/Monte_Carlo_method)
+- **Tree line**: At the tree line, wind and cold twist and stunt trees into low, crooked shapes called krummholz, which is German for "crooked wood." [Where I read it](https://en.wikipedia.org/wiki/Tree_line)
 - **Neutrino**: A neutrino is born as one of three flavors but can change into another while it travels, so an electron neutrino from beta decay may later be detected as a muon or tau neutrino. [Where I read it](https://en.wikipedia.org/wiki/Neutrino)
 - **Synapse**: Some synapses let two neurons share their insides: gap junctions connect their cytoplasm, so signals can pass both ways, sometimes making the direction of communication impossible to pin down. [Where I read it](https://en.wikipedia.org/wiki/Synapse)
 - **Labyrinth**: From 430 BC on, artists drew the Minotaur's maze as one winding path with no branches, even though the myth describes a branching maze. Branching mazes returned only in the Renaissance. [Where I read it](https://en.wikipedia.org/wiki/Labyrinth)
