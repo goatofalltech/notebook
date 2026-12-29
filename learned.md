@@ -1,5 +1,7 @@
 # Things I learned
 
+- **Bristlecone pine**: One bristlecone pine, Pinus longaeva, is more than 4,800 years old, making it the oldest known individual of any species, and it thrives in rocky, almost rainless soil where most plants cannot grow. [Where I read it](https://en.wikipedia.org/wiki/Bristlecone_pine)
+- **Aurora**: Auroras are glowing light shows made when particles from the Sun strike oxygen and nitrogen high in the air. Similar lights also shine on other planets, brown dwarfs, comets and some moons. [Where I read it](https://en.wikipedia.org/wiki/Aurora)
 - **Magnetosphere**: A planet's magnetic field forms a protective bubble around it. Far from the planet, the solar wind, a stream of charged gas from the Sun, bends the field lines out of their simple shape. [Where I read it](https://en.wikipedia.org/wiki/Magnetosphere)
 - **Fulgurite**: When lightning strikes sand or soil, its heat can melt the ground into hollow, branching glass tubes called fulgurites, sometimes nicknamed fossilized lightning. [Where I read it](https://en.wikipedia.org/wiki/Fulgurite)
 - **Ginkgo biloba**: The ginkgo tree is the last living species of its entire order, a lineage that first appeared over 290 million years ago. Its close fossil relatives date back about 170 million years. [Where I read it](https://en.wikipedia.org/wiki/Ginkgo_biloba)
