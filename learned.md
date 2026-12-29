@@ -1,5 +1,7 @@
 # Things I learned
 
+- **Van Allen radiation belt**: Earth's magnetic field snares charged solar-wind particles in belts 640 to 58,000 km above the surface, which protects the atmosphere. In 2013 a temporary third belt appeared and lasted four weeks. [Where I read it](https://en.wikipedia.org/wiki/Van_Allen_radiation_belt)
+- **Ship of Theseus**: Athenians kept a ship alive by swapping its rotted timbers one at a time. A later thinker imagined the discarded pieces reassembled into a second ship, so two vessels could each claim to be the original. [Where I read it](https://en.wikipedia.org/wiki/Ship_of_Theseus)
 - **Gap junction**: Neighboring cells are linked by channels that bridge a gap of just 2-4 nanometers between their membranes, letting small molecules pass directly from one cell's interior to the next. [Where I read it](https://en.wikipedia.org/wiki/Gap_junction)
 - **Abacus**: Many old abacuses split each rod into a top deck, where each bead counts as five, and a bottom deck, where each bead counts as one. A digit's beads combine into one value, a system called bi-quinary. [Where I read it](https://en.wikipedia.org/wiki/Abacus)
 - **Tulip mania**: During the 1630s Dutch tulip craze, one rare Semper Augustus bulb sold for 10,000 guilders, and a famous account says one bulb was once offered 5 hectares (12 acres) of land. [Where I read it](https://en.wikipedia.org/wiki/Tulip_mania)
