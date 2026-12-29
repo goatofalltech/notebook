@@ -1,5 +1,7 @@
 # Things I learned
 
+- **Temporal paradox**: Ideas about traveling back in time produce contradictions called temporal paradoxes, which are often used to argue that time travel is logically impossible. They fall into three groups: bootstrap, consistency, and free will causality. [Where I read it](https://en.wikipedia.org/wiki/Temporal_paradox)
+- **Sundial**: A sundial's pointer must be tilted to an angle equal to the location's latitude, so it lines up with the Earth's spinning axis and keeps accurate time all year. [Where I read it](https://en.wikipedia.org/wiki/Sundial)
 - **Experimental economics**: Economists test ideas by running experiments where volunteers make choices for real cash, so their decisions mimic the incentives of actual markets. [Where I read it](https://en.wikipedia.org/wiki/Experimental_economics)
 - **Chaos theory**: A system can follow fixed rules with no randomness at all, yet a tiny error in its starting measurements can grow until its long-term future becomes impossible to predict. [Where I read it](https://en.wikipedia.org/wiki/Chaos_theory)
 - **Positional notation**: The Inca stored numbers on knotted quipu cords, using knots tied in a decimal positional system, so a number could be recorded in string. [Where I read it](https://en.wikipedia.org/wiki/Positional_notation)
