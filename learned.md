@@ -1,5 +1,7 @@
 # Things I learned
 
+- **Sorites paradox**: Remove one grain at a time from a heap of sand, assuming no single grain ever decides whether it is still a heap, and you reach one grain that must still count as a heap. Yet it clearly isn't one. Where the change happens is the puzzle. [Where I read it](https://en.wikipedia.org/wiki/Sorites_paradox)
+- **Inversion (meteorology)**: Usually air gets colder as you climb, but in a temperature inversion a layer of warm air sits on top of cool air like a lid, trapping smog near the ground. [Where I read it](https://en.wikipedia.org/wiki/Inversion_%28meteorology%29)
 - **Allele**: Nearly every living human's ABO blood type comes from combinations of just six variant forms, called alleles, of a single gene. [Where I read it](https://en.wikipedia.org/wiki/Allele)
 - **Random number generation**: Numbers that look random can be fully predetermined: a pseudorandom generator always produces the same sequence if you know its starting state and its method. [Where I read it](https://en.wikipedia.org/wiki/Random_number_generation)
 - **Mechanical Turk**: A chess-playing machine shown from 1770 seemed to play on its own, but a hidden chess master moved its pieces with levers and magnets, and it toured for 84 years before a fire destroyed it in 1854. [Where I read it](https://en.wikipedia.org/wiki/Mechanical_Turk)
