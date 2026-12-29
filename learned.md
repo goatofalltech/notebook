@@ -1,5 +1,7 @@
 # Things I learned
 
+- **Experimental economics**: Economists test ideas by running experiments where volunteers make choices for real cash, so their decisions mimic the incentives of actual markets. [Where I read it](https://en.wikipedia.org/wiki/Experimental_economics)
+- **Chaos theory**: A system can follow fixed rules with no randomness at all, yet a tiny error in its starting measurements can grow until its long-term future becomes impossible to predict. [Where I read it](https://en.wikipedia.org/wiki/Chaos_theory)
 - **Positional notation**: The Inca stored numbers on knotted quipu cords, using knots tied in a decimal positional system, so a number could be recorded in string. [Where I read it](https://en.wikipedia.org/wiki/Positional_notation)
 - **Data degradation**: Computer data can quietly corrupt even when nobody uses it, because tiny, unimportant failures in the storage device build up over time until the information decays. [Where I read it](https://en.wikipedia.org/wiki/Data_degradation)
 - **Thunderstorm**: Thunderstorms are not only an Earth phenomenon: they have been observed on Jupiter, Saturn, Neptune, and probably Venus, far beyond our atmosphere. [Where I read it](https://en.wikipedia.org/wiki/Thunderstorm)
