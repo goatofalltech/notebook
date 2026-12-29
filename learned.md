@@ -1,5 +1,7 @@
 # Things I learned
 
+- **Positional notation**: The Inca stored numbers on knotted quipu cords, using knots tied in a decimal positional system, so a number could be recorded in string. [Where I read it](https://en.wikipedia.org/wiki/Positional_notation)
+- **Data degradation**: Computer data can quietly corrupt even when nobody uses it, because tiny, unimportant failures in the storage device build up over time until the information decays. [Where I read it](https://en.wikipedia.org/wiki/Data_degradation)
 - **Thunderstorm**: Thunderstorms are not only an Earth phenomenon: they have been observed on Jupiter, Saturn, Neptune, and probably Venus, far beyond our atmosphere. [Where I read it](https://en.wikipedia.org/wiki/Thunderstorm)
 - **Natural language processing**: Computers can be taught to handle human language, so they can recognize spoken words, sort texts by topic, grasp what sentences mean, and write new sentences back. [Where I read it](https://en.wikipedia.org/wiki/Natural_language_processing)
 - **Brocken spectre**: When sunlight hits a misty mountainside, your shadow can appear as a giant figure cast onto the cloud, sometimes ringed by a rainbow-coloured glory formed by water droplets. [Where I read it](https://en.wikipedia.org/wiki/Brocken_spectre)
