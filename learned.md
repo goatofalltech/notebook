@@ -1,5 +1,7 @@
 # Things I learned
 
+- **Khumbu Glacier**: Nepal's Khumbu Glacier is the world's highest glacier. It flows downhill from a source at 7,600 m (24,900 ft) to its end at 4,900 m (16,100 ft). [Where I read it](https://en.wikipedia.org/wiki/Khumbu_Glacier)
+- **ELIZA**: Built between 1964 and 1967 to mimic a therapist by reflecting words back, the ELIZA program convinced many users it understood them, though it understood nothing at all. [Where I read it](https://en.wikipedia.org/wiki/ELIZA)
 - **Stabilizing selection**: Nature often keeps traits steady by weeding out the extremes, so the most average versions of a trait are the ones that leave the most descendants. [Where I read it](https://en.wikipedia.org/wiki/Stabilizing_selection)
 - **Action potential**: A nerve signal can flip a cell's voltage in under one millisecond, yet because only a tiny number of ions cross the membrane, the ion concentrations on each side barely change. [Where I read it](https://en.wikipedia.org/wiki/Action_potential)
 - **Bristlecone pine**: One bristlecone pine, Pinus longaeva, is more than 4,800 years old, making it the oldest known individual of any species, and it thrives in rocky, almost rainless soil where most plants cannot grow. [Where I read it](https://en.wikipedia.org/wiki/Bristlecone_pine)
