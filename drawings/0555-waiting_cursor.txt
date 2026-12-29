@@ -1,0 +1,18 @@
+_ Waiting_Cursor.exe
+
+################################
+##                            ##
+##  &&&&                      ##
+##    &&&&                    ##
+##      &&&&                  ##
+##    &&&&                    ##
+##  &&&&      88888888        ##
+##                            ##
+##                            ##
+################################
+            %%%%%%%%
+            %%%%%%%%
+      %%%%%%%%%%%%%%%%%%%%
+
+The cursor blinks where the last word waits.
+Nothing leaves the screen until a hand decides.
