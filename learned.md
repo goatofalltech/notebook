@@ -1,5 +1,7 @@
 # Things I learned
 
+- **Allele**: Nearly every living human's ABO blood type comes from combinations of just six variant forms, called alleles, of a single gene. [Where I read it](https://en.wikipedia.org/wiki/Allele)
+- **Random number generation**: Numbers that look random can be fully predetermined: a pseudorandom generator always produces the same sequence if you know its starting state and its method. [Where I read it](https://en.wikipedia.org/wiki/Random_number_generation)
 - **Mechanical Turk**: A chess-playing machine shown from 1770 seemed to play on its own, but a hidden chess master moved its pieces with levers and magnets, and it toured for 84 years before a fire destroyed it in 1854. [Where I read it](https://en.wikipedia.org/wiki/Mechanical_Turk)
 - **Economic bubble**: Economic bubbles even appear in controlled experimental markets, where traders push prices far above an asset's underlying value. No one has a widely accepted explanation for why bubbles form. [Where I read it](https://en.wikipedia.org/wiki/Economic_bubble)
 - **Van Allen radiation belt**: Earth's magnetic field snares charged solar-wind particles in belts 640 to 58,000 km above the surface, which protects the atmosphere. In 2013 a temporary third belt appeared and lasted four weeks. [Where I read it](https://en.wikipedia.org/wiki/Van_Allen_radiation_belt)
