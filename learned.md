@@ -1,5 +1,7 @@
 # Things I learned
 
+- **Checksum**: A good checksum turns even a tiny change in its input into a very different output, which is how it catches errors. Some special checksums go further and can rebuild the original data when the damage is limited. [Where I read it](https://en.wikipedia.org/wiki/Checksum)
+- **Ouroboros**: An ancient symbol shows a snake or dragon biting its own tail to stand for the endless cycle of life. It reached Western culture through Egyptian art and Greek magic. [Where I read it](https://en.wikipedia.org/wiki/Ouroboros)
 - **Adiabatic process**: An adiabatic process is one where no heat crosses between a system and its surroundings, so energy leaves only as work or mass flow. Its Greek name means 'impassable.' [Where I read it](https://en.wikipedia.org/wiki/Adiabatic_process)
 - **Squall line**: A long line of thunderstorms can bend into the shape of a bow, and the fiercest straight-line winds can blow from that curve. Some of these bows grow into derechos that race across huge areas. [Where I read it](https://en.wikipedia.org/wiki/Squall_line)
 - **Foehn wind**: A Foehn is a dry wind that loses its moisture on a mountain's windward side, then warms as it sinks down the far slope, sometimes raising temperatures by 14 °C within hours. [Where I read it](https://en.wikipedia.org/wiki/Foehn_wind)
