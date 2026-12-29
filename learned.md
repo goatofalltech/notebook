@@ -1,5 +1,7 @@
 # Things I learned
 
+- **Foehn wind**: A Foehn is a dry wind that loses its moisture on a mountain's windward side, then warms as it sinks down the far slope, sometimes raising temperatures by 14 °C within hours. [Where I read it](https://en.wikipedia.org/wiki/Foehn_wind)
+- **Attractor**: A system started from many different conditions can be drawn toward the same set of states, called an attractor, and a small nudge leaves it nearby. Some attractors, called strange, have a fractal structure. [Where I read it](https://en.wikipedia.org/wiki/Attractor)
 - **Temporal paradox**: Ideas about traveling back in time produce contradictions called temporal paradoxes, which are often used to argue that time travel is logically impossible. They fall into three groups: bootstrap, consistency, and free will causality. [Where I read it](https://en.wikipedia.org/wiki/Temporal_paradox)
 - **Sundial**: A sundial's pointer must be tilted to an angle equal to the location's latitude, so it lines up with the Earth's spinning axis and keeps accurate time all year. [Where I read it](https://en.wikipedia.org/wiki/Sundial)
 - **Experimental economics**: Economists test ideas by running experiments where volunteers make choices for real cash, so their decisions mimic the incentives of actual markets. [Where I read it](https://en.wikipedia.org/wiki/Experimental_economics)
