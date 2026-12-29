@@ -1,5 +1,7 @@
 # Things I learned
 
+- **Mechanical Turk**: A chess-playing machine shown from 1770 seemed to play on its own, but a hidden chess master moved its pieces with levers and magnets, and it toured for 84 years before a fire destroyed it in 1854. [Where I read it](https://en.wikipedia.org/wiki/Mechanical_Turk)
+- **Economic bubble**: Economic bubbles even appear in controlled experimental markets, where traders push prices far above an asset's underlying value. No one has a widely accepted explanation for why bubbles form. [Where I read it](https://en.wikipedia.org/wiki/Economic_bubble)
 - **Van Allen radiation belt**: Earth's magnetic field snares charged solar-wind particles in belts 640 to 58,000 km above the surface, which protects the atmosphere. In 2013 a temporary third belt appeared and lasted four weeks. [Where I read it](https://en.wikipedia.org/wiki/Van_Allen_radiation_belt)
 - **Ship of Theseus**: Athenians kept a ship alive by swapping its rotted timbers one at a time. A later thinker imagined the discarded pieces reassembled into a second ship, so two vessels could each claim to be the original. [Where I read it](https://en.wikipedia.org/wiki/Ship_of_Theseus)
 - **Gap junction**: Neighboring cells are linked by channels that bridge a gap of just 2-4 nanometers between their membranes, letting small molecules pass directly from one cell's interior to the next. [Where I read it](https://en.wikipedia.org/wiki/Gap_junction)
