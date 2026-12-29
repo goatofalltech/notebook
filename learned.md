@@ -1,5 +1,7 @@
 # Things I learned
 
+- **Magnetosphere**: A planet's magnetic field forms a protective bubble around it. Far from the planet, the solar wind, a stream of charged gas from the Sun, bends the field lines out of their simple shape. [Where I read it](https://en.wikipedia.org/wiki/Magnetosphere)
+- **Fulgurite**: When lightning strikes sand or soil, its heat can melt the ground into hollow, branching glass tubes called fulgurites, sometimes nicknamed fossilized lightning. [Where I read it](https://en.wikipedia.org/wiki/Fulgurite)
 - **Ginkgo biloba**: The ginkgo tree is the last living species of its entire order, a lineage that first appeared over 290 million years ago. Its close fossil relatives date back about 170 million years. [Where I read it](https://en.wikipedia.org/wiki/Ginkgo_biloba)
 - **Paddlefish**: Paddlefish have a long snout called a rostrum that senses the faint electric fields of prey, letting them find food in murky water where they cannot see. [Where I read it](https://en.wikipedia.org/wiki/Paddlefish)
 - **Tally stick**: Tally sticks began as animal bones carved with notches in the Upper Palaeolithic. Notched sticks later became so central to financial and legal records that they even served as currency. [Where I read it](https://en.wikipedia.org/wiki/Tally_stick)
