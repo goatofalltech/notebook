@@ -1,5 +1,7 @@
 # Things I learned
 
+- **Gap junction**: Neighboring cells are linked by channels that bridge a gap of just 2-4 nanometers between their membranes, letting small molecules pass directly from one cell's interior to the next. [Where I read it](https://en.wikipedia.org/wiki/Gap_junction)
+- **Abacus**: Many old abacuses split each rod into a top deck, where each bead counts as five, and a bottom deck, where each bead counts as one. A digit's beads combine into one value, a system called bi-quinary. [Where I read it](https://en.wikipedia.org/wiki/Abacus)
 - **Tulip mania**: During the 1630s Dutch tulip craze, one rare Semper Augustus bulb sold for 10,000 guilders, and a famous account says one bulb was once offered 5 hectares (12 acres) of land. [Where I read it](https://en.wikipedia.org/wiki/Tulip_mania)
 - **Comoro Islands**: Volcanic islands sit in the Mozambique Channel, a strip of Indian Ocean between Madagascar and Africa. Three of them form their own nation, while Mayotte, one of the group, belongs to France. [Where I read it](https://en.wikipedia.org/wiki/Comoro_Islands)
 - **Monte Carlo method**: Some problems with fixed, exact answers can be solved by using randomness: repeating random sampling many times produces approximate numerical results, even for problems too complex for direct math. [Where I read it](https://en.wikipedia.org/wiki/Monte_Carlo_method)
