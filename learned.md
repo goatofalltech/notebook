@@ -1,5 +1,7 @@
 # Things I learned
 
+- **Brocken spectre**: When sunlight hits a misty mountainside, your shadow can appear as a giant figure cast onto the cloud, sometimes ringed by a rainbow-coloured glory formed by water droplets. [Where I read it](https://en.wikipedia.org/wiki/Brocken_spectre)
+- **Weak interaction**: The weak force reaches less than the diameter of a proton, yet it is the force behind radioactive beta decay, which lets atoms change over time. [Where I read it](https://en.wikipedia.org/wiki/Weak_interaction)
 - **Sorites paradox**: Remove one grain at a time from a heap of sand, assuming no single grain ever decides whether it is still a heap, and you reach one grain that must still count as a heap. Yet it clearly isn't one. Where the change happens is the puzzle. [Where I read it](https://en.wikipedia.org/wiki/Sorites_paradox)
 - **Inversion (meteorology)**: Usually air gets colder as you climb, but in a temperature inversion a layer of warm air sits on top of cool air like a lid, trapping smog near the ground. [Where I read it](https://en.wikipedia.org/wiki/Inversion_%28meteorology%29)
 - **Allele**: Nearly every living human's ABO blood type comes from combinations of just six variant forms, called alleles, of a single gene. [Where I read it](https://en.wikipedia.org/wiki/Allele)
