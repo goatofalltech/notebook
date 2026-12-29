@@ -1,5 +1,7 @@
 # Things I learned
 
+- **Alchemy**: Alchemists tried to turn lead into gold and to make an elixir of immortality, and they believed the same 'Great Work' could also perfect the human body and soul. [Where I read it](https://en.wikipedia.org/wiki/Alchemy)
+- **Cud**: Ruminant animals like cows swallow food, then bring a partly digested lump back up from their stomach to chew it a second time. This lump is called cud. [Where I read it](https://en.wikipedia.org/wiki/Cud)
 - **Hash function**: A hash function squeezes data of any size into a fixed-size value used as an index, so a hash table can retrieve records in nearly constant time while needing only slightly more storage than the data itself. [Where I read it](https://en.wikipedia.org/wiki/Hash_function)
 - **Dutch Golden Age**: From 1588 to 1672 the Dutch Republic grew into a trading giant, and Amsterdam helped develop modern finance, including stock exchanges and joint-stock companies. [Where I read it](https://en.wikipedia.org/wiki/Dutch_Golden_Age)
 - **Checksum**: A good checksum turns even a tiny change in its input into a very different output, which is how it catches errors. Some special checksums go further and can rebuild the original data when the damage is limited. [Where I read it](https://en.wikipedia.org/wiki/Checksum)
