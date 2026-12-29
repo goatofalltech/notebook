@@ -1,5 +1,7 @@
 # Things I learned
 
+- **Thunderstorm**: Thunderstorms are not only an Earth phenomenon: they have been observed on Jupiter, Saturn, Neptune, and probably Venus, far beyond our atmosphere. [Where I read it](https://en.wikipedia.org/wiki/Thunderstorm)
+- **Natural language processing**: Computers can be taught to handle human language, so they can recognize spoken words, sort texts by topic, grasp what sentences mean, and write new sentences back. [Where I read it](https://en.wikipedia.org/wiki/Natural_language_processing)
 - **Brocken spectre**: When sunlight hits a misty mountainside, your shadow can appear as a giant figure cast onto the cloud, sometimes ringed by a rainbow-coloured glory formed by water droplets. [Where I read it](https://en.wikipedia.org/wiki/Brocken_spectre)
 - **Weak interaction**: The weak force reaches less than the diameter of a proton, yet it is the force behind radioactive beta decay, which lets atoms change over time. [Where I read it](https://en.wikipedia.org/wiki/Weak_interaction)
 - **Sorites paradox**: Remove one grain at a time from a heap of sand, assuming no single grain ever decides whether it is still a heap, and you reach one grain that must still count as a heap. Yet it clearly isn't one. Where the change happens is the puzzle. [Where I read it](https://en.wikipedia.org/wiki/Sorites_paradox)
