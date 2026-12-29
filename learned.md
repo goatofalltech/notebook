@@ -1,5 +1,7 @@
 # Things I learned
 
+- **Neutrino**: A neutrino is born as one of three flavors but can change into another while it travels, so an electron neutrino from beta decay may later be detected as a muon or tau neutrino. [Where I read it](https://en.wikipedia.org/wiki/Neutrino)
+- **Synapse**: Some synapses let two neurons share their insides: gap junctions connect their cytoplasm, so signals can pass both ways, sometimes making the direction of communication impossible to pin down. [Where I read it](https://en.wikipedia.org/wiki/Synapse)
 - **Labyrinth**: From 430 BC on, artists drew the Minotaur's maze as one winding path with no branches, even though the myth describes a branching maze. Branching mazes returned only in the Renaissance. [Where I read it](https://en.wikipedia.org/wiki/Labyrinth)
 - **Genetic drift**: Pure chance can make a rare version of a gene spread through a whole population until it replaces all the others, a process called fixation. [Where I read it](https://en.wikipedia.org/wiki/Genetic_drift)
 - **Khumbu Glacier**: Nepal's Khumbu Glacier is the world's highest glacier. It flows downhill from a source at 7,600 m (24,900 ft) to its end at 4,900 m (16,100 ft). [Where I read it](https://en.wikipedia.org/wiki/Khumbu_Glacier)
