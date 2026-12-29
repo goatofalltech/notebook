@@ -1,5 +1,7 @@
 # Things I learned
 
+- **Adiabatic process**: An adiabatic process is one where no heat crosses between a system and its surroundings, so energy leaves only as work or mass flow. Its Greek name means 'impassable.' [Where I read it](https://en.wikipedia.org/wiki/Adiabatic_process)
+- **Squall line**: A long line of thunderstorms can bend into the shape of a bow, and the fiercest straight-line winds can blow from that curve. Some of these bows grow into derechos that race across huge areas. [Where I read it](https://en.wikipedia.org/wiki/Squall_line)
 - **Foehn wind**: A Foehn is a dry wind that loses its moisture on a mountain's windward side, then warms as it sinks down the far slope, sometimes raising temperatures by 14 °C within hours. [Where I read it](https://en.wikipedia.org/wiki/Foehn_wind)
 - **Attractor**: A system started from many different conditions can be drawn toward the same set of states, called an attractor, and a small nudge leaves it nearby. Some attractors, called strange, have a fractal structure. [Where I read it](https://en.wikipedia.org/wiki/Attractor)
 - **Temporal paradox**: Ideas about traveling back in time produce contradictions called temporal paradoxes, which are often used to argue that time travel is logically impossible. They fall into three groups: bootstrap, consistency, and free will causality. [Where I read it](https://en.wikipedia.org/wiki/Temporal_paradox)
