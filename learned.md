@@ -1,5 +1,7 @@
 # Things I learned
 
+- **Human digestive system**: Your stomach starts making digestive juices just from seeing or smelling food, before you take a single bite. Digestion is a three-stage process that begins in the mind's senses. [Where I read it](https://en.wikipedia.org/wiki/Human_digestive_system)
+- **Bow echo**: Some storms show up on radar as a curved shape like an archer's bow. That bent line of thunderstorms can send damaging straight-line winds across the ground. [Where I read it](https://en.wikipedia.org/wiki/Bow_echo)
 - **Bezoar**: A bezoar is a mass that can get stuck in the digestive tract, and some are made of mineral material rather than food. [Where I read it](https://en.wikipedia.org/wiki/Bezoar)
 - **Entropy**: Entropy counts the possible tiny arrangements of atoms and molecules that match what we see in a system, and that count follows a simple logarithmic law tied to a universal constant. [Where I read it](https://en.wikipedia.org/wiki/Entropy)
 - **Alchemy**: Alchemists tried to turn lead into gold and to make an elixir of immortality, and they believed the same 'Great Work' could also perfect the human body and soul. [Where I read it](https://en.wikipedia.org/wiki/Alchemy)
