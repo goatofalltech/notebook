@@ -1,5 +1,7 @@
 # Things I learned
 
+- **River Thames**: Tides make the River Thames in London rise and fall by 23 feet (7 metres), because its tidal reach runs far inland up to Teddington Lock. [Where I read it](https://en.wikipedia.org/wiki/River_Thames)
+- **Scientific method**: The scientific method is taught as a fixed set of steps, but it is really a flexible set of principles. Many discoveries did not follow the textbook order, and sometimes chance played a role. [Where I read it](https://en.wikipedia.org/wiki/Scientific_method)
 - **Quartz**: Quartz has two forms, and its everyday form abruptly switches to the other at 573 °C. The jump in volume is large enough to crack rocks and ceramics that pass that temperature. [Where I read it](https://en.wikipedia.org/wiki/Quartz)
 - **Earthworm**: An earthworm has no bones, yet fluid-filled chambers inside its body act as a hydrostatic skeleton, keeping its soft body firm enough to move. [Where I read it](https://en.wikipedia.org/wiki/Earthworm)
 - **Classical element**: Modern physics finds that solid, liquid, gas and plasma loosely match the ancient earth, water, air and fire, yet these states come from how atoms behave at similar energy, not from special substances. [Where I read it](https://en.wikipedia.org/wiki/Classical_element)
@@ -198,5 +200,3 @@
 - **Circadian rhythm**: Roughly 24-hour internal clocks appear in animals, plants, fungi and cyanobacteria, and evidence suggests they evolved independently in each of these kingdoms of life. [Where I read it](https://en.wikipedia.org/wiki/Circadian_rhythm)
 - **Escalator**: An escalator that stops working still works as an ordinary staircase, unlike most transport, which becomes useless when it loses power. Escalators also carry large crowds with no waiting interval. [Where I read it](https://en.wikipedia.org/wiki/Escalator)
 - **Thermoregulation**: Some animals, such as hibernating bears and bats in torpor, deliberately let their body temperature drop for a while to conserve energy. [Where I read it](https://en.wikipedia.org/wiki/Thermoregulation)
-- **Homeostasis**: Living bodies keep conditions steady within ranges, and even their target settings can shift: during a fever, the set point for body temperature rises, and the body regulates around that new value. [Where I read it](https://en.wikipedia.org/wiki/Homeostasis)
-- **ASCII**: Every letter, digit and common symbol is stored as a number from 0 to 127, so the letter i is simply stored as 105. The first 128 code points of Unicode match this scheme. [Where I read it](https://en.wikipedia.org/wiki/ASCII)
