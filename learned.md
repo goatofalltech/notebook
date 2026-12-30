@@ -1,5 +1,7 @@
 # Things I learned
 
+- **Mineral**: The same compound, silicon dioxide, counts as two different minerals when its atoms form different crystal structures. Quartz and stishovite are the pair the article gives as an example. [Where I read it](https://en.wikipedia.org/wiki/Mineral)
+- **Gastric acid**: When the stomach makes its strong acid, the cells doing it release bicarbonate into the blood, which briefly makes the blood more alkaline. This is called an alkaline tide. [Where I read it](https://en.wikipedia.org/wiki/Gastric_acid)
 - **Rumen**: The rumen, a large stomach chamber in ruminants, is packed with microbes that ferment tough, fiber-rich plant food that most mammal digestive systems cannot break down. [Where I read it](https://en.wikipedia.org/wiki/Rumen)
 - **Temporal paradox**: Time-travel puzzles fall into three groups: bootstrap, consistency, and free-will paradoxes. People often use them to argue that time travel is logically impossible. [Where I read it](https://en.wikipedia.org/wiki/Temporal_paradox)
 - **Soft robotics**: Some robots are built from squishy materials like silicone, rubber, and hydrogels instead of hard metal, so they can work close to people more safely. [Where I read it](https://en.wikipedia.org/wiki/Soft_robotics)
@@ -198,5 +200,3 @@
 - **IUCN Red List**: As of 2023, the IUCN Red List had assessed 150,388 species, and 42,108 of them were at risk of extinction, mostly because of human activity such as overfishing, hunting, and land development. [Where I read it](https://en.wikipedia.org/wiki/IUCN_Red_List)
 - **Yawn**: Yawning can spread from one animal to another, even between different species, as seen in chimpanzees, dogs, cats, birds and reptiles. Watching someone yawn can set off your own yawn. [Where I read it](https://en.wikipedia.org/wiki/Yawn)
 - **Hippocampus**: Some neurons in rat and mouse hippocampi act as place cells, firing bursts of signals only when the animal passes through one specific spot in its surroundings, like a built-in map of where it is. [Where I read it](https://en.wikipedia.org/wiki/Hippocampus)
-- **Telegraphy**: A heliograph sent messages by flashing reflected sunlight, and it stayed standard military equipment as late as World War II. [Where I read it](https://en.wikipedia.org/wiki/Telegraphy)
-- **Déjà vu**: Déjà vu is the eerie feeling of having already lived the present moment, even though no earlier time can be found. Roughly two-thirds of surveyed people say they have felt it at least once. [Where I read it](https://en.wikipedia.org/wiki/D%C3%A9j%C3%A0_vu)
