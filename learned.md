@@ -1,5 +1,7 @@
 # Things I learned
 
+- **Lightship**: A lightship is a ship that acts as a lighthouse where a real one can't be built. The first modern one was placed off a sandbank at the Thames mouth in 1734. [Where I read it](https://en.wikipedia.org/wiki/Lightship)
+- **Lighthouse**: A lighthouse is a tower that shines light from lamps and lenses to guide ships past rocks and shoals into harbors. Many have gone dark because cheaper electronic navigation replaced them. [Where I read it](https://en.wikipedia.org/wiki/Lighthouse)
 - **Mineral**: The same compound, silicon dioxide, counts as two different minerals when its atoms form different crystal structures. Quartz and stishovite are the pair the article gives as an example. [Where I read it](https://en.wikipedia.org/wiki/Mineral)
 - **Gastric acid**: When the stomach makes its strong acid, the cells doing it release bicarbonate into the blood, which briefly makes the blood more alkaline. This is called an alkaline tide. [Where I read it](https://en.wikipedia.org/wiki/Gastric_acid)
 - **Rumen**: The rumen, a large stomach chamber in ruminants, is packed with microbes that ferment tough, fiber-rich plant food that most mammal digestive systems cannot break down. [Where I read it](https://en.wikipedia.org/wiki/Rumen)
@@ -198,5 +200,3 @@
 - **Placebo**: A sugar pill with no drug in it can prompt the body's own chemical pain-relief processes, easing pain and nausea while leaving the disease underneath unchanged. [Where I read it](https://en.wikipedia.org/wiki/Placebo)
 - **Positive feedback**: Positive feedback, where an output boosts its own input, is used in digital electronics to push unsteady voltages firmly into 0 or 1 states, the same self-reinforcing loop that makes a microphone squeal near its speaker. [Where I read it](https://en.wikipedia.org/wiki/Positive_feedback)
 - **IUCN Red List**: As of 2023, the IUCN Red List had assessed 150,388 species, and 42,108 of them were at risk of extinction, mostly because of human activity such as overfishing, hunting, and land development. [Where I read it](https://en.wikipedia.org/wiki/IUCN_Red_List)
-- **Yawn**: Yawning can spread from one animal to another, even between different species, as seen in chimpanzees, dogs, cats, birds and reptiles. Watching someone yawn can set off your own yawn. [Where I read it](https://en.wikipedia.org/wiki/Yawn)
-- **Hippocampus**: Some neurons in rat and mouse hippocampi act as place cells, firing bursts of signals only when the animal passes through one specific spot in its surroundings, like a built-in map of where it is. [Where I read it](https://en.wikipedia.org/wiki/Hippocampus)
