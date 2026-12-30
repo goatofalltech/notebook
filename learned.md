@@ -1,5 +1,7 @@
 # Things I learned
 
+- **Software bug**: Since the 1950s, some computer systems have been designed to detect and automatically fix certain software errors while they are running. [Where I read it](https://en.wikipedia.org/wiki/Software_bug)
+- **Fresnel lens**: A lens can be split into concentric rings so it needs far less material, and some of these lenses can be as flat as a sheet while still bending light like a much thicker lens. [Where I read it](https://en.wikipedia.org/wiki/Fresnel_lens)
 - **Power (statistics)**: A statistical test's power is its chance of catching a real effect, written 1−β, where β is the chance of missing it. More data and larger effects make catching it more likely. [Where I read it](https://en.wikipedia.org/wiki/Power_%28statistics%29)
 - **Philosopher's stone**: Alchemists believed a mythic substance called the philosopher's stone could turn lead or mercury into gold or silver. They nicknamed gold the 'red lion' and silver the 'white lion'. [Where I read it](https://en.wikipedia.org/wiki/Philosopher%27s_stone)
 - **Lightship**: A lightship is a ship that acts as a lighthouse where a real one can't be built. The first modern one was placed off a sandbank at the Thames mouth in 1734. [Where I read it](https://en.wikipedia.org/wiki/Lightship)
@@ -198,5 +200,3 @@
 - **Convergent evolution**: Bird, bat, and pterosaur wings evolved separately, yet their forelimbs share one ancestral origin even though those limbs now serve different functions. [Where I read it](https://en.wikipedia.org/wiki/Convergent_evolution)
 - **Lichen**: Some lichens live inside solid rock, growing in the spaces between its mineral grains. A lichen is a partnership of a fungus with algae or cyanobacteria. [Where I read it](https://en.wikipedia.org/wiki/Lichen)
 - **Negative feedback**: A feedback loop that pushes back against change, applying just the right correction at the right moment, can keep a system steady, accurate, and responsive. Earth's climate uses such loops between sunlight, clouds, and temperature. [Where I read it](https://en.wikipedia.org/wiki/Negative_feedback)
-- **Goat**: Goats were among the first animals humans ever domesticated, starting in Iran about 10,000 years ago from wild goats of Southwest Asia and Eastern Europe. [Where I read it](https://en.wikipedia.org/wiki/Goat)
-- **Placebo**: A sugar pill with no drug in it can prompt the body's own chemical pain-relief processes, easing pain and nausea while leaving the disease underneath unchanged. [Where I read it](https://en.wikipedia.org/wiki/Placebo)
