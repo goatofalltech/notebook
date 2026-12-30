@@ -1,5 +1,7 @@
 # Things I learned
 
+- **Soft robotics**: Some robots are built from squishy materials like silicone, rubber, and hydrogels instead of hard metal, so they can work close to people more safely. [Where I read it](https://en.wikipedia.org/wiki/Soft_robotics)
+- **Dream**: Dreams can only be studied through a person's verbal report of their memory, not the dream itself, so scientists cannot prove that animals, human fetuses, or pre-verbal infants dream. [Where I read it](https://en.wikipedia.org/wiki/Dream)
 - **Design of experiments**: Scientists can learn how things vary without creating the change themselves: in a quasi-experiment, they pick out natural conditions that already shape the outcome and observe them. [Where I read it](https://en.wikipedia.org/wiki/Design_of_experiments)
 - **Peristalsis**: Your gut moves food with a rolling wave: rings of muscle relax, squeeze behind the food so it can't slide back, then push it forward. Earthworms crawl using the same trick. [Where I read it](https://en.wikipedia.org/wiki/Peristalsis)
 - **Double-entry bookkeeping**: Every financial transaction is written down twice, as equal and opposite debit and credit entries, so the books always balance and errors or fraud can be caught. [Where I read it](https://en.wikipedia.org/wiki/Double-entry_bookkeeping)
@@ -198,5 +200,3 @@
 - **Telegraphy**: A heliograph sent messages by flashing reflected sunlight, and it stayed standard military equipment as late as World War II. [Where I read it](https://en.wikipedia.org/wiki/Telegraphy)
 - **Déjà vu**: Déjà vu is the eerie feeling of having already lived the present moment, even though no earlier time can be found. Roughly two-thirds of surveyed people say they have felt it at least once. [Where I read it](https://en.wikipedia.org/wiki/D%C3%A9j%C3%A0_vu)
 - **Markhor**: The markhor, a wild goat of Central and South Asian mountains, has a name meaning 'snake eater', from an ancient belief that it hunted and ate snakes. [Where I read it](https://en.wikipedia.org/wiki/Markhor)
-- **Punched tape**: Computer data was once stored as small holes punched in a long paper strip, an idea borrowed from punched cards that controlled looms in the 18th century and carried telegraph messages from 1842. [Where I read it](https://en.wikipedia.org/wiki/Punched_tape)
-- **Goat tower**: Some wineries have built tall, multi-story goat houses with ramps spiralling up the outside, so goats can climb to the top. The idea began in Portugal in the 19th century. [Where I read it](https://en.wikipedia.org/wiki/Goat_tower)
