@@ -1,5 +1,7 @@
 # Things I learned
 
+- **Classical element**: Modern physics finds that solid, liquid, gas and plasma loosely match the ancient earth, water, air and fire, yet these states come from how atoms behave at similar energy, not from special substances. [Where I read it](https://en.wikipedia.org/wiki/Classical_element)
+- **Digestive enzyme**: Digestive enzymes don't work only in animal guts. Carnivorous plants use them to break down their prey, and inside each cell they sit in lysosomes, helping the cell survive. [Where I read it](https://en.wikipedia.org/wiki/Digestive_enzyme)
 - **Software bug**: Since the 1950s, some computer systems have been designed to detect and automatically fix certain software errors while they are running. [Where I read it](https://en.wikipedia.org/wiki/Software_bug)
 - **Fresnel lens**: A lens can be split into concentric rings so it needs far less material, and some of these lenses can be as flat as a sheet while still bending light like a much thicker lens. [Where I read it](https://en.wikipedia.org/wiki/Fresnel_lens)
 - **Power (statistics)**: A statistical test's power is its chance of catching a real effect, written 1−β, where β is the chance of missing it. More data and larger effects make catching it more likely. [Where I read it](https://en.wikipedia.org/wiki/Power_%28statistics%29)
@@ -198,5 +200,3 @@
 - **ASCII**: Every letter, digit and common symbol is stored as a number from 0 to 127, so the letter i is simply stored as 105. The first 128 code points of Unicode match this scheme. [Where I read it](https://en.wikipedia.org/wiki/ASCII)
 - **Cyanobacteria**: Cyanobacteria split water using sunlight and release the oxygen as a byproduct. Over billions of years this turned Earth's oxygen-free air into one with free oxygen, an event called the Great Oxidation Event. [Where I read it](https://en.wikipedia.org/wiki/Cyanobacteria)
 - **Convergent evolution**: Bird, bat, and pterosaur wings evolved separately, yet their forelimbs share one ancestral origin even though those limbs now serve different functions. [Where I read it](https://en.wikipedia.org/wiki/Convergent_evolution)
-- **Lichen**: Some lichens live inside solid rock, growing in the spaces between its mineral grains. A lichen is a partnership of a fungus with algae or cyanobacteria. [Where I read it](https://en.wikipedia.org/wiki/Lichen)
-- **Negative feedback**: A feedback loop that pushes back against change, applying just the right correction at the right moment, can keep a system steady, accurate, and responsive. Earth's climate uses such loops between sunlight, clouds, and temperature. [Where I read it](https://en.wikipedia.org/wiki/Negative_feedback)
