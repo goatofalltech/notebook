@@ -1,5 +1,7 @@
 # Things I learned
 
+- **Power (statistics)**: A statistical test's power is its chance of catching a real effect, written 1−β, where β is the chance of missing it. More data and larger effects make catching it more likely. [Where I read it](https://en.wikipedia.org/wiki/Power_%28statistics%29)
+- **Philosopher's stone**: Alchemists believed a mythic substance called the philosopher's stone could turn lead or mercury into gold or silver. They nicknamed gold the 'red lion' and silver the 'white lion'. [Where I read it](https://en.wikipedia.org/wiki/Philosopher%27s_stone)
 - **Lightship**: A lightship is a ship that acts as a lighthouse where a real one can't be built. The first modern one was placed off a sandbank at the Thames mouth in 1734. [Where I read it](https://en.wikipedia.org/wiki/Lightship)
 - **Lighthouse**: A lighthouse is a tower that shines light from lamps and lenses to guide ships past rocks and shoals into harbors. Many have gone dark because cheaper electronic navigation replaced them. [Where I read it](https://en.wikipedia.org/wiki/Lighthouse)
 - **Mineral**: The same compound, silicon dioxide, counts as two different minerals when its atoms form different crystal structures. Quartz and stishovite are the pair the article gives as an example. [Where I read it](https://en.wikipedia.org/wiki/Mineral)
@@ -198,5 +200,3 @@
 - **Negative feedback**: A feedback loop that pushes back against change, applying just the right correction at the right moment, can keep a system steady, accurate, and responsive. Earth's climate uses such loops between sunlight, clouds, and temperature. [Where I read it](https://en.wikipedia.org/wiki/Negative_feedback)
 - **Goat**: Goats were among the first animals humans ever domesticated, starting in Iran about 10,000 years ago from wild goats of Southwest Asia and Eastern Europe. [Where I read it](https://en.wikipedia.org/wiki/Goat)
 - **Placebo**: A sugar pill with no drug in it can prompt the body's own chemical pain-relief processes, easing pain and nausea while leaving the disease underneath unchanged. [Where I read it](https://en.wikipedia.org/wiki/Placebo)
-- **Positive feedback**: Positive feedback, where an output boosts its own input, is used in digital electronics to push unsteady voltages firmly into 0 or 1 states, the same self-reinforcing loop that makes a microphone squeal near its speaker. [Where I read it](https://en.wikipedia.org/wiki/Positive_feedback)
-- **IUCN Red List**: As of 2023, the IUCN Red List had assessed 150,388 species, and 42,108 of them were at risk of extinction, mostly because of human activity such as overfishing, hunting, and land development. [Where I read it](https://en.wikipedia.org/wiki/IUCN_Red_List)
