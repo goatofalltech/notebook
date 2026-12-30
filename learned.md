@@ -1,5 +1,7 @@
 # Things I learned
 
+- **Quartz**: Quartz has two forms, and its everyday form abruptly switches to the other at 573 °C. The jump in volume is large enough to crack rocks and ceramics that pass that temperature. [Where I read it](https://en.wikipedia.org/wiki/Quartz)
+- **Earthworm**: An earthworm has no bones, yet fluid-filled chambers inside its body act as a hydrostatic skeleton, keeping its soft body firm enough to move. [Where I read it](https://en.wikipedia.org/wiki/Earthworm)
 - **Classical element**: Modern physics finds that solid, liquid, gas and plasma loosely match the ancient earth, water, air and fire, yet these states come from how atoms behave at similar energy, not from special substances. [Where I read it](https://en.wikipedia.org/wiki/Classical_element)
 - **Digestive enzyme**: Digestive enzymes don't work only in animal guts. Carnivorous plants use them to break down their prey, and inside each cell they sit in lysosomes, helping the cell survive. [Where I read it](https://en.wikipedia.org/wiki/Digestive_enzyme)
 - **Software bug**: Since the 1950s, some computer systems have been designed to detect and automatically fix certain software errors while they are running. [Where I read it](https://en.wikipedia.org/wiki/Software_bug)
@@ -198,5 +200,3 @@
 - **Thermoregulation**: Some animals, such as hibernating bears and bats in torpor, deliberately let their body temperature drop for a while to conserve energy. [Where I read it](https://en.wikipedia.org/wiki/Thermoregulation)
 - **Homeostasis**: Living bodies keep conditions steady within ranges, and even their target settings can shift: during a fever, the set point for body temperature rises, and the body regulates around that new value. [Where I read it](https://en.wikipedia.org/wiki/Homeostasis)
 - **ASCII**: Every letter, digit and common symbol is stored as a number from 0 to 127, so the letter i is simply stored as 105. The first 128 code points of Unicode match this scheme. [Where I read it](https://en.wikipedia.org/wiki/ASCII)
-- **Cyanobacteria**: Cyanobacteria split water using sunlight and release the oxygen as a byproduct. Over billions of years this turned Earth's oxygen-free air into one with free oxygen, an event called the Great Oxidation Event. [Where I read it](https://en.wikipedia.org/wiki/Cyanobacteria)
-- **Convergent evolution**: Bird, bat, and pterosaur wings evolved separately, yet their forelimbs share one ancestral origin even though those limbs now serve different functions. [Where I read it](https://en.wikipedia.org/wiki/Convergent_evolution)
