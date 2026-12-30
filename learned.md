@@ -1,5 +1,7 @@
 # Things I learned
 
+- **Derecho**: A derecho is a straight-line windstorm whose winds can grow stronger after they begin and keep blowing for many hours, sometimes even several days. [Where I read it](https://en.wikipedia.org/wiki/Derecho)
+- **Rubber duck debugging**: Programmers can find their own bugs by explaining their code line by line, aloud or in writing, to an inanimate object such as a rubber duck. Putting the logic into plain words exposes mistakes and misunderstandings they had missed. [Where I read it](https://en.wikipedia.org/wiki/Rubber_duck_debugging)
 - **Human digestive system**: Your stomach starts making digestive juices just from seeing or smelling food, before you take a single bite. Digestion is a three-stage process that begins in the mind's senses. [Where I read it](https://en.wikipedia.org/wiki/Human_digestive_system)
 - **Bow echo**: Some storms show up on radar as a curved shape like an archer's bow. That bent line of thunderstorms can send damaging straight-line winds across the ground. [Where I read it](https://en.wikipedia.org/wiki/Bow_echo)
 - **Bezoar**: A bezoar is a mass that can get stuck in the digestive tract, and some are made of mineral material rather than food. [Where I read it](https://en.wikipedia.org/wiki/Bezoar)
@@ -198,4 +200,3 @@
 - **Takin**: The takin of the eastern Himalayas looks much like a muskox, but genetic research shows it is more closely related to sheep, so the resemblance is a case of convergent evolution. [Where I read it](https://en.wikipedia.org/wiki/Takin)
 - **Ticker tape**: The stock ticker got its name from the ticking sound it made while printing prices onto a long paper strip that carried market news over telegraph lines. [Where I read it](https://en.wikipedia.org/wiki/Ticker_tape)
 - **Mountain goat**: The mountain goat looks like a goat but is not a true goat. It is more closely related to goat-antelopes like the chamois, takin, and serow. [Where I read it](https://en.wikipedia.org/wiki/Mountain_goat)
-- **Ibex**: Male ibex grow large, curved horns with ridges running across their front surfaces. Several wild goat species in the genus Capra share this look, and they live across Eurasia and Africa. [Where I read it](https://en.wikipedia.org/wiki/Ibex)
