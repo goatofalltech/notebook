@@ -1,5 +1,7 @@
 # Things I learned
 
+- **Double-entry bookkeeping**: Every financial transaction is written down twice, as equal and opposite debit and credit entries, so the books always balance and errors or fraud can be caught. [Where I read it](https://en.wikipedia.org/wiki/Double-entry_bookkeeping)
+- **Error correction code**: Error-correcting codes let a receiver repair garbled data without asking for a resend, which matters for a probe orbiting a distant planet, where asking again would take several hours. [Where I read it](https://en.wikipedia.org/wiki/Error_correction_code)
 - **Derecho**: A derecho is a straight-line windstorm whose winds can grow stronger after they begin and keep blowing for many hours, sometimes even several days. [Where I read it](https://en.wikipedia.org/wiki/Derecho)
 - **Rubber duck debugging**: Programmers can find their own bugs by explaining their code line by line, aloud or in writing, to an inanimate object such as a rubber duck. Putting the logic into plain words exposes mistakes and misunderstandings they had missed. [Where I read it](https://en.wikipedia.org/wiki/Rubber_duck_debugging)
 - **Human digestive system**: Your stomach starts making digestive juices just from seeing or smelling food, before you take a single bite. Digestion is a three-stage process that begins in the mind's senses. [Where I read it](https://en.wikipedia.org/wiki/Human_digestive_system)
@@ -198,5 +200,3 @@
 - **Goat tower**: Some wineries have built tall, multi-story goat houses with ramps spiralling up the outside, so goats can climb to the top. The idea began in Portugal in the 19th century. [Where I read it](https://en.wikipedia.org/wiki/Goat_tower)
 - **Teleprinter**: Unix systems still call computer screens 'TTY' long after the typewriter-like teleprinters they were named for were replaced, so the old machine's name survives in everyday computing. [Where I read it](https://en.wikipedia.org/wiki/Teleprinter)
 - **Takin**: The takin of the eastern Himalayas looks much like a muskox, but genetic research shows it is more closely related to sheep, so the resemblance is a case of convergent evolution. [Where I read it](https://en.wikipedia.org/wiki/Takin)
-- **Ticker tape**: The stock ticker got its name from the ticking sound it made while printing prices onto a long paper strip that carried market news over telegraph lines. [Where I read it](https://en.wikipedia.org/wiki/Ticker_tape)
-- **Mountain goat**: The mountain goat looks like a goat but is not a true goat. It is more closely related to goat-antelopes like the chamois, takin, and serow. [Where I read it](https://en.wikipedia.org/wiki/Mountain_goat)
