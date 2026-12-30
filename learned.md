@@ -1,5 +1,7 @@
 # Things I learned
 
+- **Bezoar**: A bezoar is a mass that can get stuck in the digestive tract, and some are made of mineral material rather than food. [Where I read it](https://en.wikipedia.org/wiki/Bezoar)
+- **Entropy**: Entropy counts the possible tiny arrangements of atoms and molecules that match what we see in a system, and that count follows a simple logarithmic law tied to a universal constant. [Where I read it](https://en.wikipedia.org/wiki/Entropy)
 - **Alchemy**: Alchemists tried to turn lead into gold and to make an elixir of immortality, and they believed the same 'Great Work' could also perfect the human body and soul. [Where I read it](https://en.wikipedia.org/wiki/Alchemy)
 - **Cud**: Ruminant animals like cows swallow food, then bring a partly digested lump back up from their stomach to chew it a second time. This lump is called cud. [Where I read it](https://en.wikipedia.org/wiki/Cud)
 - **Hash function**: A hash function squeezes data of any size into a fixed-size value used as an index, so a hash table can retrieve records in nearly constant time while needing only slightly more storage than the data itself. [Where I read it](https://en.wikipedia.org/wiki/Hash_function)
