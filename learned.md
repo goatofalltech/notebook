@@ -1,5 +1,7 @@
 # Things I learned
 
+- **Design of experiments**: Scientists can learn how things vary without creating the change themselves: in a quasi-experiment, they pick out natural conditions that already shape the outcome and observe them. [Where I read it](https://en.wikipedia.org/wiki/Design_of_experiments)
+- **Peristalsis**: Your gut moves food with a rolling wave: rings of muscle relax, squeeze behind the food so it can't slide back, then push it forward. Earthworms crawl using the same trick. [Where I read it](https://en.wikipedia.org/wiki/Peristalsis)
 - **Double-entry bookkeeping**: Every financial transaction is written down twice, as equal and opposite debit and credit entries, so the books always balance and errors or fraud can be caught. [Where I read it](https://en.wikipedia.org/wiki/Double-entry_bookkeeping)
 - **Error correction code**: Error-correcting codes let a receiver repair garbled data without asking for a resend, which matters for a probe orbiting a distant planet, where asking again would take several hours. [Where I read it](https://en.wikipedia.org/wiki/Error_correction_code)
 - **Derecho**: A derecho is a straight-line windstorm whose winds can grow stronger after they begin and keep blowing for many hours, sometimes even several days. [Where I read it](https://en.wikipedia.org/wiki/Derecho)
@@ -198,5 +200,3 @@
 - **Markhor**: The markhor, a wild goat of Central and South Asian mountains, has a name meaning 'snake eater', from an ancient belief that it hunted and ate snakes. [Where I read it](https://en.wikipedia.org/wiki/Markhor)
 - **Punched tape**: Computer data was once stored as small holes punched in a long paper strip, an idea borrowed from punched cards that controlled looms in the 18th century and carried telegraph messages from 1842. [Where I read it](https://en.wikipedia.org/wiki/Punched_tape)
 - **Goat tower**: Some wineries have built tall, multi-story goat houses with ramps spiralling up the outside, so goats can climb to the top. The idea began in Portugal in the 19th century. [Where I read it](https://en.wikipedia.org/wiki/Goat_tower)
-- **Teleprinter**: Unix systems still call computer screens 'TTY' long after the typewriter-like teleprinters they were named for were replaced, so the old machine's name survives in everyday computing. [Where I read it](https://en.wikipedia.org/wiki/Teleprinter)
-- **Takin**: The takin of the eastern Himalayas looks much like a muskox, but genetic research shows it is more closely related to sheep, so the resemblance is a case of convergent evolution. [Where I read it](https://en.wikipedia.org/wiki/Takin)
